@@ -164,3 +164,17 @@ body .entrada-titol.amb-sub em { display: block; font-size: clamp(var(--fs-lg), 
   body .entrada-meta-item::before { content: none !important; }
   body .entrada-subtitol { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 }
+
+/* ── Vídeo del Short (YouTube) ── */
+.ef-video-card{display:grid;grid-template-columns:132px 1fr;gap:24px;align-items:center;background:var(--navy-dark);padding:20px 26px;color:#fff;text-decoration:none;transition:background var(--dur);}
+.ef-video-card:hover{background:var(--navy-ink);}
+.ef-video-img{position:relative;display:block;line-height:0;}
+.ef-video-img img{width:100%;height:auto;display:block;}
+.ef-video-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:rgba(18,40,80,.82);border:2px solid #fff;transition:background var(--dur),border-color var(--dur);}
+.ef-video-play::after{content:'';position:absolute;top:50%;left:50%;transform:translate(-38%,-50%);border-left:13px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent;}
+.ef-video-card:hover .ef-video-play{background:var(--gold);border-color:var(--gold);}
+.ef-video-txt{display:flex;flex-direction:column;gap:9px;}
+.ef-video-txt .ef-tit{color:var(--gold-light);margin:0;}
+.ef-video-txt strong{font-family:var(--font-serif,'Playfair Display',serif);font-size:var(--fs-lg);font-weight:700;line-height:1.3;}
+.ef-video-meta{font-size:var(--fs-xs);color:rgba(255,255,255,.7);letter-spacing:var(--ls-wide);text-transform:uppercase;}
+@media(max-width:600px){.ef-video-card{grid-template-columns:100px 1fr;gap:16px;padding:16px 18px;}}

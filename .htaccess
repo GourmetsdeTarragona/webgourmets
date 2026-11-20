@@ -32,6 +32,14 @@ Options -Indexes
   RewriteRule (^|/)\.(git|claude)(/|$) - [F,L]
 </IfModule>
 
+# ---- 3b. Adreces trencades que Google ha trobat (Search Console, 9/11/2026) ----
+# La carpeta /entrades/ no té índex: porta al blog.
+# /entrades/bolets- és un enllaç tallat de l'article dels bolets.
+<IfModule mod_rewrite.c>
+  RewriteRule ^entrades/?$ https://www.gourmetsdetarragona.com/pages/blog.html [R=301,L]
+  RewriteRule ^entrades/bolets-?$ https://www.gourmetsdetarragona.com/entrades/bolets-muntanyes-prades.html [R=301,L]
+</IfModule>
+
 # ---- 4. Memòria cau ----
 # Les imatges i tipografies no canvien de nom: 30 dies.
 # CSS i JS sí que es retoquen: 7 dies.
