@@ -406,9 +406,10 @@ ${rel.map(x => `      <article>
   const ld = [{
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Blog', item: `${DOMINI}/pages/blog.html` },
-      { '@type': 'ListItem', position: 2, name: NOM_FILTRE[filtreDe(p)].es, item: `${DOMINI}/pages/blog.html?cat=${filtreDe(p)}` },
-      { '@type': 'ListItem', position: 3, name: p.titol_es, item: url },
+      { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${DOMINI}/` },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: `${DOMINI}/pages/blog.html` },
+      { '@type': 'ListItem', position: 3, name: NOM_FILTRE[filtreDe(p)].es, item: `${DOMINI}/pages/blog.html?cat=${filtreDe(p)}` },
+      { '@type': 'ListItem', position: 4, name: p.titol_es, item: url },
     ],
   }];
   if (r) ld.push({
