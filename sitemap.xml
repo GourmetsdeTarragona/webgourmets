@@ -69,6 +69,20 @@
     </video:video>
   </url>
   <url>
+    <loc>https://www.gourmetsdetarragona.com/entrades/monjos-poblet.html</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <video:video>
+      <video:thumbnail_loc>https://www.gourmetsdetarragona.com/assets/img/video/monjos-poblet.jpg</video:thumbnail_loc>
+      <video:title>La verdad de como comian los monjes de Poblet: dos platos, poco vino y silencio</video:title>
+      <video:description>Comian dos platos al dia, sin carne y sin hablar, y se hicieron tan ricos que un rey quiso morir vestido como ellos. Un gourmet de hoy moja pan en aceite frente a las murallas de Poblet y aparece en 1151, entre los monjes del Cister que levantaron diecisiete granjas y un imperio agricola en la Conca de Barbera.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/xsoS53I1Tr4</video:player_loc>
+      <video:duration>262</video:duration>
+      <video:publication_date>2026-11-24</video:publication_date>
+    </video:video>
+  </url>
+  <url>
     <loc>https://www.gourmetsdetarragona.com/entrades/posit-pineda-cronica-2026.html</loc>
     <lastmod>2026-11-07</lastmod>
     <changefreq>monthly</changefreq>

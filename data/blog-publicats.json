@@ -12,6 +12,18 @@
     "color_bg": "#122850"
   },
   {
+    "slug": "monjos-poblet",
+    "categoria": "video",
+    "data": "2026-11-24",
+    "titol_es": "Qué comían los monjes de Poblet",
+    "titol_ca": "Què menjaven els monjos de Poblet",
+    "resum_es": "Dos platos cocidos, una libra de pan y un cuarto de litro de vino al día, sin carne y sin hablar. Y con esa austeridad levantaron diecisiete granjas y un imperio agrícola.",
+    "resum_ca": "Dos plats cuits, una lliura de pa i un quart de litre de vi al dia, sense carn i sense parlar. I amb aquella austeritat van aixecar disset granges i un imperi agrícola.",
+    "img": "assets/img/video/monjos-poblet.jpg",
+    "min_lectura": 4,
+    "color_bg": "#122850"
+  },
+  {
     "slug": "posit-pineda-cronica-2026",
     "categoria": "cronica",
     "data": "2026-11-07",
