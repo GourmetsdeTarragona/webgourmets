@@ -293,6 +293,15 @@ function setLang(lang) {
 }catch(e){}})();
 </script>
 <link rel="stylesheet" href="../assets/css/entrada-final.css?v=20261024">
+<style>
+/* Reproductor del episodio dentro de un articulo que ya existia */
+.ev-emb{margin:0 0 46px;}
+.ev-emb-tit{font-size:var(--fs-xs);font-weight:700;letter-spacing:var(--ls-wider);text-transform:uppercase;color:var(--gold);margin-bottom:12px;display:block;}
+.ev-marc{position:relative;width:100%;padding-top:56.25%;background:#000;border:1px solid var(--border);}
+.ev-marc iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;}
+.ev-emb-peu{font-size:var(--fs-xs);color:var(--muted);font-style:italic;margin-top:10px;padding-left:8px;border-left:2px solid var(--gold);opacity:.8;line-height:1.5;}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "El vino de Tarraco que se bebia en Roma. Un gourmet en Tarraco, episodio 7", "description": "La sobremesa de un banquete en la Tarraco del ano 90: el vino que se vendia hasta en Roma, elogiado por Plinio y Marcial, y el conditum paradoxum.", "thumbnailUrl": "https://www.gourmetsdetarragona.com/assets/img/video/vi-tarraco.jpg", "uploadDate": "2026-10-16", "duration": "PT2M42S", "embedUrl": "https://www.youtube-nocookie.com/embed/45uScgnfkK8", "contentUrl": "https://www.youtube.com/watch?v=45uScgnfkK8", "publisher": {"@type": "Organization", "name": "Associacio Gourmets de Tarragona", "url": "https://www.gourmetsdetarragona.com"}}</script>
 </head>
 <body>
 <a class="skip-link t" href="#main" data-es="Saltar al contenido" data-ca="Salta al contingut">Saltar al contenido</a>
@@ -413,6 +422,14 @@ function setLang(lang) {
 
 <!-- COS -->
 <main id="main" class="entrada-cos">
+<div class="ev-emb">
+  <span class="ev-emb-tit t" data-es="El episodio en vídeo" data-ca="L&#39;episodi en vídeo">El episodio en vídeo</span>
+  <div class="ev-marc">
+    <iframe src="https://www.youtube-nocookie.com/embed/45uScgnfkK8" title="El vino de Tarraco que se bebía en Roma | Un gourmet en Tarraco 7" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+  <p class="ev-emb-peu t" data-es="Episodio 7 de «Un gourmet en Tarraco»: la sobremesa, el vino que se bebía en Roma y el conditum paradoxum. Tres minutos." data-ca="Episodi 7 d&#39;«Un gourmet en Tarraco»: la sobretaula, el vi que es bevia a Roma i el conditum paradoxum. Tres minuts.">Episodio 7 de «Un gourmet en Tarraco»: la sobremesa, el vino que se bebía en Roma y el conditum paradoxum. Tres minutos.</p>
+</div>
+
 
   <!-- INTRO -->
   <div class="e-grid-2">

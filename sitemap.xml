@@ -350,9 +350,17 @@
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/entrades/jean-leon-ceferino-carrion.html</loc>
-    <lastmod>2026-05-05</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <video:video>
+      <video:thumbnail_loc>https://www.gourmetsdetarragona.com/assets/img/video/jean-leon.jpg</video:thumbnail_loc>
+      <video:title>El vino de la Casa Blanca lo planto un friegaplatos de Santander: la vida de Jean Leon</video:title>
+      <video:description>De Santander a Hollywood y de Hollywood al Penedes: la vida de Ceferino Carrion, Jean Leon, el hombre que planto en Torrelavit la vina cuyo vino acabo sirviendose en la Casa Blanca.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/0q1r44EZ-c8</video:player_loc>
+      <video:duration>353</video:duration>
+      <video:publication_date>2026-11-18</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/entrades/los-5-magnificos-priorat.html</loc>
@@ -404,9 +412,17 @@
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/entrades/vino-tarragona.html</loc>
-    <lastmod>2026-04-01</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <video:video>
+      <video:thumbnail_loc>https://www.gourmetsdetarragona.com/assets/img/video/vi-tarraco.jpg</video:thumbnail_loc>
+      <video:title>El vino de Tarraco que se bebia en Roma. Un gourmet en Tarraco, episodio 7</video:title>
+      <video:description>La sobremesa de un banquete en la Tarraco del ano 90: el vino que se vendia hasta en Roma, elogiado por Plinio y Marcial, y el conditum paradoxum.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/45uScgnfkK8</video:player_loc>
+      <video:duration>162</video:duration>
+      <video:publication_date>2026-10-16</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/entrades/kema-cronica-2026.html</loc>
@@ -416,9 +432,17 @@
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/entrades/el-garum.html</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <video:video>
+      <video:thumbnail_loc>https://www.gourmetsdetarragona.com/assets/img/video/garum-tarraco.jpg</video:thumbnail_loc>
+      <video:title>Garum: la salsa de pescado que adoraban los romanos. Un gourmet en Tarraco, episodio 3</video:title>
+      <video:description>El puerto de Tarraco, los pescadores y la fabrica de salazon donde se hacia el garum, la salsa de pescado fermentado que los romanos ponian en casi todo.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/L9AZGiCAU40</video:player_loc>
+      <video:duration>120</video:duration>
+      <video:publication_date>2026-10-16</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/entrades/el-moretum.html</loc>

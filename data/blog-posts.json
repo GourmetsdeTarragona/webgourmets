@@ -554,7 +554,8 @@
     "resum_es": "Ceferino Carrión cruzó los Pirineos a pie y acabó sirviendo la última cena a Marilyn Monroe. Su legado: el primer Cabernet Sauvignon elaborado en España.",
     "resum_ca": "Ceferino Carrión va creuar els Pirineus a peu i va acabar servint el darrer sopar a Marilyn Monroe. El seu llegat: el primer Cabernet Sauvignon elaborat a Espanya.",
     "img": "assets/img/jeanleon/jean-leon-copa-la-scala.jpg",
-    "min_lectura": 8
+    "min_lectura": 8,
+    "data_mod": "2026-11-28"
   },
   {
     "slug": "los-5-magnificos-priorat",
@@ -674,7 +675,8 @@
     "resum_es": "Ocho denominaciones, ocho territorios con voz propia. Una lectura por la historia, los suelos y las variedades del vino de Tarragona.",
     "resum_ca": "Vuit denominacions, vuit territoris amb veu pròpia. Una lectura per la història, els sòls i les varietats del vi de Tarragona.",
     "img": "assets/img/vins/paisatge-tarragona.jpg",
-    "min_lectura": 12
+    "min_lectura": 12,
+    "data_mod": "2026-11-28"
   },
   {
     "slug": "kema-cronica-2026",
@@ -701,7 +703,8 @@
     "resum_es": "Pescado, sal, fermentación y tiempo. El condimento universal que Tarraco fabricaba y exportaba al mundo. Su herencia vive en las anchoas de tu nevera.",
     "resum_ca": "Peix, sal, fermentació i temps. El condiment universal que Tàrraco fabricava i exportava al món. La seva herència viu en les anxoves de la teva nevera.",
     "img": "assets/img/garum/garum-hero.jpg",
-    "min_lectura": 4
+    "min_lectura": 4,
+    "data_mod": "2026-11-28"
   },
   {
     "slug": "el-moretum",
