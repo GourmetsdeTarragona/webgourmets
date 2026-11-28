@@ -37,6 +37,7 @@ const CAT = {
   cultura:     { es: 'Cultura', ca: 'Cultura' },
   noticia:     { es: 'Actualidad', ca: 'Actualitat' },
   event:       { es: 'Asociación', ca: 'Associació' },
+  video:       { es: 'Un gourmet en el tiempo', ca: 'Un gourmet en el temps' },
 };
 const FILTRES = [
   { id: 'tots',       es: 'Todo', ca: 'Tot' },
@@ -44,11 +45,12 @@ const FILTRES = [
   { id: 'vins',       es: 'Vinos', ca: 'Vins' },
   { id: 'producte',   es: 'Producto y tradición', ca: 'Producte i tradició' },
   { id: 'cultura',    es: 'Cultura', ca: 'Cultura' },
+  { id: 'video',      es: 'Vídeos', ca: 'Vídeos' },
   { id: 'actualitat', es: 'Actualidad', ca: 'Actualitat' },
 ];
 function filtreDe(p) {
   if (p.restaurant) return 'recorregut';
-  return { vi: 'vins', curiositats: 'producte', cultura: 'cultura' }[p.categoria] || 'actualitat';
+  return { vi: 'vins', curiositats: 'producte', cultura: 'cultura', video: 'video' }[p.categoria] || 'actualitat';
 }
 
 /* ── Utilitats ── */
@@ -235,8 +237,33 @@ let sm = llegeix('sitemap.xml').replace(/\r\n/g, '\n');
 const urls = [...sm.matchAll(/  <url>[\s\S]*?<\/url>\n?/g)].map(m => m[0].endsWith('\n') ? m[0] : m[0] + '\n');
 const altres = urls.filter(u => !u.includes('/entrades/'))
   .map(u => u.includes('/pages/blog.html') ? u.replace(/<lastmod>[^<]*<\/lastmod>/, `<lastmod>${publicats[0].data}</lastmod>`) : u);
-const entrades = publicats.map(p => `  <url>\n    <loc>${DOMINI}/entrades/${p.slug}.html</loc>\n    <lastmod>${p.data_mod || p.data}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n  </url>\n`);
+/* Vídeo: si l'article té un VideoObject (JSON-LD) i el reproductor de YouTube incrustat
+   (iframe), s'afegeix <video:video> perquè Google trobi el vídeo des del sitemap.
+   Sense iframe no es posa: una targeta-enllaç no compta com a vídeo per a Google. */
+function videoTags(slug) {
+  const f = path.join(REPO, 'entrades', slug + '.html');
+  if (!fs.existsSync(f)) return '';
+  const html = fs.readFileSync(f, 'utf8');
+  if (!/<iframe[^>]+youtube(-nocookie)?\.com\/embed\//i.test(html)) return '';
+  const out = [];
+  for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    let d;
+    try { d = JSON.parse(m[1]); } catch (e) { console.warn(`  ! ${slug}: JSON-LD no vàlid, vídeo fora del sitemap`); continue; }
+    for (const v of [].concat(d['@graph'] || d)) {
+      if (!v || v['@type'] !== 'VideoObject' || !v.embedUrl || !v.thumbnailUrl || !v.name) continue;
+      const seg = (/^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/.exec(v.duration || '') || []).slice(1).map(Number);
+      const durada = seg.length ? (seg[0] || 0) * 3600 + (seg[1] || 0) * 60 + (seg[2] || 0) : 0;
+      out.push(`    <video:video>\n      <video:thumbnail_loc>${xml(v.thumbnailUrl)}</video:thumbnail_loc>\n      <video:title>${xml(v.name)}</video:title>\n      <video:description>${xml(String(v.description || v.name).slice(0, 2048))}</video:description>\n      <video:player_loc>${xml(v.embedUrl)}</video:player_loc>\n${durada ? `      <video:duration>${durada}</video:duration>\n` : ''}${v.uploadDate ? `      <video:publication_date>${xml(v.uploadDate)}</video:publication_date>\n` : ''}    </video:video>\n`);
+    }
+  }
+  return out.join('');
+}
+const entrades = publicats.map(p => `  <url>\n    <loc>${DOMINI}/entrades/${p.slug}.html</loc>\n    <lastmod>${p.data_mod || p.data}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n${videoTags(p.slug)}  </url>\n`);
 sm = sm.slice(0, sm.indexOf('  <url>')) + altres.join('') + entrades.join('') + '</urlset>\n';
+if (entrades.some(u => u.includes('<video:video>')) && !sm.includes('xmlns:video=')) {
+  sm = sm.replace('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">');
+}
 escriu('sitemap.xml', sm);
 
 /* ── 11. Articles: molles de pa, bloc final comú i neteja de peces antigues ──
