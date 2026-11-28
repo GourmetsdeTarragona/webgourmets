@@ -1,5 +1,57 @@
 [
   {
+    "slug": "iberos-calafell",
+    "categoria": "video",
+    "data": "2026-11-03",
+    "titol_es": "Qué comían los íberos",
+    "titol_ca": "Què menjaven els ibers",
+    "subtitol_es": "En esta costa ya se hacía vino antes de que llegaran los romanos",
+    "subtitol_ca": "En aquesta costa ja es feia vi abans que arribessin els romans",
+    "resum_es": "Calafell, hacia el 230 a. C. Molino de mano, horno de barro, gachas con habas y una prensa de vino en una granja de aquí al lado. Y cerveza en la casa del jefe.",
+    "resum_ca": "Calafell, cap al 230 a. C. Molí de mà, forn de fang, farinetes amb faves i una premsa de vi en una granja d'aquí al costat. I cervesa a la casa del cap.",
+    "img": "assets/img/video/iberos-calafell-card.jpg",
+    "min_lectura": 5
+  },
+  {
+    "slug": "romans-tarraco",
+    "categoria": "video",
+    "data": "2026-11-07",
+    "titol_es": "Qué comían los romanos",
+    "titol_ca": "Què menjaven els romans",
+    "subtitol_es": "Un día entero en la Tarraco del año 90, del amanecer a la sobremesa",
+    "subtitol_ca": "Un dia sencer a la Tarraco de l'any 90, de l'alba a la sobretaula",
+    "resum_es": "Desayuno de pie en la calle, el puerto y el garum, un mercado sin un solo tomate y una cena recostados y sin tenedor. Los siete episodios de Tarraco, seguidos.",
+    "resum_ca": "Esmorzar dret al carrer, el port i el garum, un mercat sense ni un sol tomàquet i un sopar ajaguts i sense forquilla. Els set episodis de Tarraco, seguits.",
+    "img": "assets/img/video/romans-tarraco-card.jpg",
+    "min_lectura": 5
+  },
+  {
+    "slug": "turtuxa-tortosa",
+    "categoria": "video",
+    "data": "2026-11-10",
+    "titol_es": "Qué se comía en la Tortosa andalusí",
+    "titol_ca": "Què es menjava a la Tortosa andalusina",
+    "subtitol_es": "La cocina que nos dejó al-Ándalus, hacia el año 1050",
+    "subtitol_ca": "La cuina que ens va deixar al-Àndalus, cap a l'any 1050",
+    "resum_es": "Albóndiga, alcachofa, azafrán, berenjena, azúcar, almirez. Media despensa habla todavía su lengua. Un día en Turtusha: la noria, el zoco y la mesa de un notable.",
+    "resum_ca": "Mandonguilla, carxofa, safrà, albergínia, sucre, morter. Mitja rebosta parla encara la seva llengua. Un dia a Turtusha: la sénia, el soc i la taula d'un notable.",
+    "img": "assets/img/video/turtuxa-tortosa-card.jpg",
+    "min_lectura": 5
+  },
+  {
+    "slug": "escaladei-priorat",
+    "categoria": "video",
+    "data": "2026-11-17",
+    "titol_es": "Historia del vino del Priorat",
+    "titol_ca": "Història del vi del Priorat",
+    "subtitol_es": "Así lo hacían los monjes de Escaladei en 1324",
+    "subtitol_ca": "Així el feien els monjos d'Escaladei el 1324",
+    "resum_es": "El vino más valorado de Cataluña lo empezaron unos monjes que no probaban la carne y comían solos, en silencio. Y la comarca se llama así por ellos.",
+    "resum_ca": "El vi més valorat de Catalunya el van començar uns monjos que no tastaven la carn i menjaven sols, en silenci. I la comarca es diu així per ells.",
+    "img": "assets/img/video/escaladei-priorat-card.jpg",
+    "min_lectura": 5
+  },
+  {
     "slug": "monjos-poblet",
     "categoria": "video",
     "data": "2026-11-24",

@@ -24,6 +24,30 @@
     "color_bg": "#122850"
   },
   {
+    "slug": "escaladei-priorat",
+    "categoria": "video",
+    "data": "2026-11-17",
+    "titol_es": "Historia del vino del Priorat",
+    "titol_ca": "Història del vi del Priorat",
+    "resum_es": "El vino más valorado de Cataluña lo empezaron unos monjes que no probaban la carne y comían solos, en silencio. Y la comarca se llama así por ellos.",
+    "resum_ca": "El vi més valorat de Catalunya el van començar uns monjos que no tastaven la carn i menjaven sols, en silenci. I la comarca es diu així per ells.",
+    "img": "assets/img/video/escaladei-priorat-card.jpg",
+    "min_lectura": 5,
+    "color_bg": "#122850"
+  },
+  {
+    "slug": "turtuxa-tortosa",
+    "categoria": "video",
+    "data": "2026-11-10",
+    "titol_es": "Qué se comía en la Tortosa andalusí",
+    "titol_ca": "Què es menjava a la Tortosa andalusina",
+    "resum_es": "Albóndiga, alcachofa, azafrán, berenjena, azúcar, almirez. Media despensa habla todavía su lengua. Un día en Turtusha: la noria, el zoco y la mesa de un notable.",
+    "resum_ca": "Mandonguilla, carxofa, safrà, albergínia, sucre, morter. Mitja rebosta parla encara la seva llengua. Un dia a Turtusha: la sénia, el soc i la taula d'un notable.",
+    "img": "assets/img/video/turtuxa-tortosa-card.jpg",
+    "min_lectura": 5,
+    "color_bg": "#122850"
+  },
+  {
     "slug": "posit-pineda-cronica-2026",
     "categoria": "cronica",
     "data": "2026-11-07",
@@ -36,6 +60,18 @@
     "color_bg": "#122850"
   },
   {
+    "slug": "romans-tarraco",
+    "categoria": "video",
+    "data": "2026-11-07",
+    "titol_es": "Qué comían los romanos",
+    "titol_ca": "Què menjaven els romans",
+    "resum_es": "Desayuno de pie en la calle, el puerto y el garum, un mercado sin un solo tomate y una cena recostados y sin tenedor. Los siete episodios de Tarraco, seguidos.",
+    "resum_ca": "Esmorzar dret al carrer, el port i el garum, un mercat sense ni un sol tomàquet i un sopar ajaguts i sense forquilla. Els set episodis de Tarraco, seguits.",
+    "img": "assets/img/video/romans-tarraco-card.jpg",
+    "min_lectura": 5,
+    "color_bg": "#122850"
+  },
+  {
     "slug": "calcotada-manual-supervivencia",
     "categoria": "curiositats",
     "data": "2026-11-03",
@@ -45,6 +81,18 @@
     "resum_ca": "Com s'agafa, es pela i es menja un calçot sense delatar-te. La guerra del pitet, l'examen del porró i l'avís més important: no t'omplis.",
     "img": "assets/img/calcotada/teula.jpg",
     "min_lectura": 9,
+    "color_bg": "#122850"
+  },
+  {
+    "slug": "iberos-calafell",
+    "categoria": "video",
+    "data": "2026-11-03",
+    "titol_es": "Qué comían los íberos",
+    "titol_ca": "Què menjaven els ibers",
+    "resum_es": "Calafell, hacia el 230 a. C. Molino de mano, horno de barro, gachas con habas y una prensa de vino en una granja de aquí al lado. Y cerveza en la casa del jefe.",
+    "resum_ca": "Calafell, cap al 230 a. C. Molí de mà, forn de fang, farinetes amb faves i una premsa de vi en una granja d'aquí al costat. I cervesa a la casa del cap.",
+    "img": "assets/img/video/iberos-calafell-card.jpg",
+    "min_lectura": 5,
     "color_bg": "#122850"
   },
   {
