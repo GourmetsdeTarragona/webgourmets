@@ -7,7 +7,10 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ---- Nav scroll (afegeix classe .solid en scroll) ---- */
   const nav = document.getElementById('nav');
   if (nav) {
-    const onScroll = () => nav.classList.toggle('solid', window.scrollY > 60);
+    /* Pagines clares de dalt a baix (p. ex. videos/): la barra ha de ser opaca sempre,
+       si no les lletres blanques queden invisibles sobre el fons clar. */
+    const sempreSolid = nav.dataset.solid === 'always';
+    const onScroll = () => nav.classList.toggle('solid', sempreSolid || window.scrollY > 60);
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
   }

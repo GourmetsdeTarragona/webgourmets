@@ -235,20 +235,19 @@ escriu('feed.xml', feed);
 /* ── 10. Sitemap: es regeneren només les URLs d'entrades/ ── */
 let sm = llegeix('sitemap.xml').replace(/\r\n/g, '\n');
 const urls = [...sm.matchAll(/  <url>[\s\S]*?<\/url>\n?/g)].map(m => m[0].endsWith('\n') ? m[0] : m[0] + '\n');
-const altres = urls.filter(u => !u.includes('/entrades/'))
+const altres = urls.filter(u => !u.includes('/entrades/') && !u.includes('/videos/'))
   .map(u => u.includes('/pages/blog.html') ? u.replace(/<lastmod>[^<]*<\/lastmod>/, `<lastmod>${publicats[0].data}</lastmod>`) : u);
 /* Vídeo: si l'article té un VideoObject (JSON-LD) i el reproductor de YouTube incrustat
    (iframe), s'afegeix <video:video> perquè Google trobi el vídeo des del sitemap.
    Sense iframe no es posa: una targeta-enllaç no compta com a vídeo per a Google. */
-function videoTags(slug) {
-  const f = path.join(REPO, 'entrades', slug + '.html');
+function videoTags(f, nom) {
   if (!fs.existsSync(f)) return '';
   const html = fs.readFileSync(f, 'utf8');
   if (!/<iframe[^>]+youtube(-nocookie)?\.com\/embed\//i.test(html)) return '';
   const out = [];
   for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
     let d;
-    try { d = JSON.parse(m[1]); } catch (e) { console.warn(`  ! ${slug}: JSON-LD no vàlid, vídeo fora del sitemap`); continue; }
+    try { d = JSON.parse(m[1]); } catch (e) { console.warn(`  ! ${nom}: JSON-LD no vàlid, vídeo fora del sitemap`); continue; }
     for (const v of [].concat(d['@graph'] || d)) {
       if (!v || v['@type'] !== 'VideoObject' || !v.embedUrl || !v.thumbnailUrl || !v.name) continue;
       const seg = (/^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/.exec(v.duration || '') || []).slice(1).map(Number);
@@ -258,8 +257,21 @@ function videoTags(slug) {
   }
   return out.join('');
 }
-const entrades = publicats.map(p => `  <url>\n    <loc>${DOMINI}/entrades/${p.slug}.html</loc>\n    <lastmod>${p.data_mod || p.data}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n${videoTags(p.slug)}  </url>\n`);
-sm = sm.slice(0, sm.indexOf('  <url>')) + altres.join('') + entrades.join('') + '</urlset>\n';
+const entrades = publicats.map(p => `  <url>\n    <loc>${DOMINI}/entrades/${p.slug}.html</loc>\n    <lastmod>${p.data_mod || p.data}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n  </url>\n`);
+/* Pagines de video: existeixen per VEURE el video, aixi que el <video:video>
+   va aqui i no als articles. Search Console deia dels articles que el video
+   era contingut complementari de la pagina i no els indexava. */
+const VIDEOS = fs.existsSync(path.join(REPO, 'data/videos.json'))
+  ? JSON.parse(llegeix('data/videos.json')).videos : [];
+const pagsVideo = [];
+if (VIDEOS.length) {
+  const ultim = VIDEOS.map(v => v.data_mod || v.data).sort().pop();
+  pagsVideo.push(`  <url>\n    <loc>${DOMINI}/videos/</loc>\n    <lastmod>${ultim}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>\n`);
+  for (const v of VIDEOS) {
+    pagsVideo.push(`  <url>\n    <loc>${DOMINI}/videos/${v.slug}.html</loc>\n    <lastmod>${v.data_mod || v.data}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n${videoTags(path.join(REPO, 'videos', v.slug + '.html'), v.slug)}  </url>\n`);
+  }
+}
+sm = sm.slice(0, sm.indexOf('  <url>')) + altres.join('') + entrades.join('') + pagsVideo.join('') + '</urlset>\n';
 if (entrades.some(u => u.includes('<video:video>')) && !sm.includes('xmlns:video=')) {
   sm = sm.replace('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">');
@@ -458,6 +470,8 @@ for (const p of POSTS) {
 console.log(`\nFet${DRY ? ' (simulació)' : ''}: blog.html (${UNITATS.length} targetes), blog-publicats.json, feed.xml (${publicats.length}), sitemap.xml (${altres.length} pàgines + ${entrades.length} entrades), ${articlesCanviats} articles actualitzats.`);
 /* Guia per temes (pages/gastronomia-tarragona.html): mateixos articles publicats */
 if (!DRY) {
+  try { require("./genera-videos.js"); }
+  catch (e) { console.log("ATENCIO: les pagines de video no s'han pogut regenerar: " + e.message); }
   try { require('./genera-guia.js'); }
   catch (e) { console.log('ATENCIÓ: la guia no s\'ha pogut actualitzar: ' + e.message); }
 }
