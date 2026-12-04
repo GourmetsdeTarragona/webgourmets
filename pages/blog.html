@@ -100,6 +100,9 @@
 /* Al mòbil les pestanyes s'esvaeixen a la dreta: indica que n'hi ha més lliscant */
 @media(max-width:760px){.filtres-inner{-webkit-mask-image:linear-gradient(to right,#000 85%,transparent);mask-image:linear-gradient(to right,#000 85%,transparent);}}
 .filtres-inner::-webkit-scrollbar{display:none;}
+.blog-videos{max-width:1180px;margin:0 auto;padding:14px 4% 0;text-align:right;}
+.blog-videos a{font-size:var(--fs-xs);font-weight:700;letter-spacing:var(--ls-wide);text-transform:uppercase;color:var(--navy-dark);border-bottom:1px solid transparent;}
+.blog-videos a:hover{border-bottom-color:var(--gold);color:var(--gold);}
 .filtre{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;background:none;border:0;border-bottom:2px solid transparent;padding:16px 14px 14px;font-family:var(--font-body);font-size:var(--fs-xs);font-weight:700;letter-spacing:var(--ls-wide);text-transform:uppercase;color:var(--muted);cursor:pointer;transition:color var(--dur),border-color var(--dur);min-height:48px;}
 .filtre:hover{color:var(--navy);}
 .filtre.actiu{color:var(--navy-dark);border-bottom-color:var(--gold);}
@@ -309,7 +312,7 @@ document.addEventListener('DOMContentLoaded', function() {
         </div>
       </div>
       <div class="nav-item">
-        <a href="blog.html" class="t" data-es="Blog Gourmet" data-ca="Blog Gourmet">Blog Gourmet</a>
+        <a href="blog.html" class="t" aria-haspopup="true" data-es="Blog Gourmet" data-ca="Blog Gourmet">Blog Gourmet</a><div class="dropdown"><a href="blog.html" class="t" data-es="Todos los artículos" data-ca="Tots els articles">Todos los artículos</a><a href="../videos/" class="t" data-es="Vídeos" data-ca="Vídeos">Vídeos</a></div>
       </div>
       <div class="nav-item">
         <a href="contacte.html" class="t" data-es="Contacto" data-ca="Contacte">Contacto</a>
@@ -332,6 +335,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="mobile-item"><a href="premis.html" class="t" data-es="Premios" data-ca="Premis">Premios</a></div>
     <div class="mobile-item"><a href="esdeveniments.html" class="t" data-es="Eventos" data-ca="Esdeveniments">Eventos</a></div>
     <div class="mobile-item"><a href="blog.html" class="t" data-es="Blog Gourmet" data-ca="Blog Gourmet">Blog Gourmet</a></div>
+    <div class="mobile-item"><a href="../videos/" class="t" data-es="Vídeos" data-ca="Vídeos">Vídeos</a></div>
     <div class="mobile-item"><a href="contacte.html" class="t" data-es="Contacto" data-ca="Contacte">Contacto</a></div>
     <div class="mobile-item"><a href="newsletter.html" class="t" data-es="Newsletter" data-ca="Newsletter">Newsletter</a></div>
     <div class="mobile-lang">
@@ -375,6 +379,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <!-- /BLOG:AUTO:FILTRES -->
   </div>
 </nav>
+<p class="blog-videos"><a class="t" href="../videos/" data-es="Ver todos los vídeos &#8594;" data-ca="Veure tots els vídeos &#8594;">Ver todos los vídeos &#8594;</a></p>
 
 <div class="blog-cos" id="blog-cos">
 
@@ -1002,7 +1007,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <li><a href="restaurants.html" class="t" data-es="Restaurantes" data-ca="Restaurants">Restaurantes</a></li>
         <li><a href="premis.html" class="t" data-es="Premios" data-ca="Premis">Premios</a></li>
         <li><a href="esdeveniments.html" class="t" data-es="Eventos" data-ca="Esdeveniments">Eventos</a></li>
-        <li><a href="blog.html" class="t" data-es="Blog Gourmet" data-ca="Blog Gourmet">Blog Gourmet</a></li>
+        <li><a href="blog.html" class="t" data-es="Blog Gourmet" data-ca="Blog Gourmet">Blog Gourmet</a></li><li><a href="../videos/" class="t" data-es="Vídeos" data-ca="Vídeos">Vídeos</a></li>
         <li><a href="gastronomia-tarragona.html" class="t" data-es="Gastronomía de Tarragona" data-ca="Gastronomia de Tarragona">Gastronomía de Tarragona</a></li>
         <li><a href="newsletter.html" class="t" data-es="Newsletter" data-ca="Newsletter">Newsletter</a></li>
       </ul>
