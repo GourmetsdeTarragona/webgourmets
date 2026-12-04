@@ -245,7 +245,7 @@ ${SET_LANG}
 function index() {
   const url = `${DOMINI}/videos/`;
   const ld = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'CollectionPage', '@id': url, url, name: 'Vídeos · Un gourmet en el tiempo',
+    { '@type': 'CollectionPage', '@id': url, url, name: 'La mesa de antes · Un gourmet en el tiempo',
       description: 'Los episodios de «Un gourmet en el tiempo»: un gourmet de hoy viaja por las épocas del Camp de Tarragona comiendo y bebiendo.',
       inLanguage: 'es-ES', isPartOf: { '@type': 'WebSite', name: 'Gourmets de Tarragona', url: DOMINI } },
     { '@type': 'ItemList', itemListElement: VIDEOS.map((v, i) => ({
@@ -262,14 +262,14 @@ function index() {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
 <link rel="shortcut icon" href="../favicon.ico">
-<title>Vídeos: Un gourmet en el tiempo · Gourmets de Tarragona</title>
+<title>La mesa de antes: qué se comía aquí · Gourmets de Tarragona</title>
 <meta name="description" content="Los episodios de «Un gourmet en el tiempo»: qué se comía y se bebía en el Camp de Tarragona hace dos mil años, en 1324 o en 1050. Historia de la gastronomía en vídeo.">
 <meta name="author" content="Gourmets de Tarragona">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${url}">
-<meta property="og:title" content="Vídeos: Un gourmet en el tiempo">
+<meta property="og:title" content="La mesa de antes · Un gourmet en el tiempo">
 <meta property="og:description" content="Qué se comía y se bebía en el Camp de Tarragona hace dos mil años, en 1324 o en 1050.">
 <meta property="og:image" content="${DOMINI}/${VIDEOS[0].thumb}">
 <meta property="og:site_name" content="Gourmets de Tarragona">
@@ -281,6 +281,7 @@ ${JSON.stringify(ld)}
 ${CSS_COMU}
 ${CSS_VIDEO}
 <style>
+.vp-index-kicker{display:block;font-size:var(--fs-xs);font-weight:700;letter-spacing:var(--ls-wider);text-transform:uppercase;color:var(--gold);margin-bottom:12px;}
 .vp-index-h1{font-family:var(--font-serif);font-size:clamp(1.8rem,5vw,3rem);color:var(--navy-dark);line-height:1.1;font-weight:700;margin:0 0 14px;}
 .vp-index-sub{font-size:var(--fs-base);font-weight:300;color:var(--text);line-height:1.7;max-width:640px;margin:0 0 44px;}
 .vp-index .vp-graella{gap:30px 24px;}
@@ -296,7 +297,8 @@ ${NAV}
   <nav class="vp-migues" aria-label="Migas de pan">
     <a class="t" href="../index.html" data-es="Inicio" data-ca="Inici">Inicio</a><span aria-hidden="true">›</span><span class="t" data-es="Vídeos" data-ca="Vídeos">Vídeos</span>
   </nav>
-  <h1 class="vp-index-h1 t" data-es="Un gourmet en el tiempo" data-ca="Un gourmet en el temps">Un gourmet en el tiempo</h1>
+  <span class="vp-index-kicker t" data-es="Un gourmet en el tiempo" data-ca="Un gourmet en el temps">Un gourmet en el tiempo</span>
+  <h1 class="vp-index-h1 t" data-es="La mesa de antes" data-ca="La taula d'abans">La mesa de antes</h1>
   ${t('vp-index-sub', 'Un gourmet de hoy cierra los ojos, viaja a otra época del Camp de Tarragona y la recorre comiendo. Siempre vuelve al presente con un plato actual.', "Un gourmet d'avui tanca els ulls, viatja a una altra època del Camp de Tarragona i la recorre menjant. Sempre torna al present amb un plat actual.", 'p')}
   <div class="vp-graella">
 ${VIDEOS.map(v => `    <article class="vp-card">
