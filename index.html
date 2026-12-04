@@ -509,8 +509,8 @@
 </style>
 <script>
 (function(){
-  var CATS_ES={cronica:'Crónica',previa:'Previa',noticia:'Noticia',cultura:'Cultura',vi:'Vinos',event:'Evento',curiositats:'Curiosidad'};
-  var CATS_CA={cronica:'Crònica',previa:'Prèvia',noticia:'Notícia',cultura:'Cultura',vi:'Vins',event:'Esdeveniment',curiositats:'Curiositat'};
+  var CATS_ES={cronica:'Crónica',previa:'Previa',noticia:'Noticia',cultura:'Cultura',vi:'Vinos',event:'Evento',curiositats:'Curiosidad',video:'Vídeo'};
+  var CATS_CA={cronica:'Crònica',previa:'Prèvia',noticia:'Notícia',cultura:'Cultura',vi:'Vins',event:'Esdeveniment',curiositats:'Curiositat',video:'Vídeo'};
   var MONTHS_ES=['ene.','feb.','mar.','abr.','may.','jun.','jul.','ago.','sept.','oct.','nov.','dic.'];
   var MONTHS_CA=['gen.','febr.','març','abr.','maig','juny','jul.','ag.','set.','oct.','nov.','des.'];
 
@@ -523,7 +523,13 @@
   function renderCards(posts, lang){
     var grid=document.getElementById('blog-preview-grid');
     if(!grid)return;
-    var top=posts.slice(0,3);
+    // Com a molt un article de vídeo: si no, els tres darrers serien del canal
+    // i la portada semblaria YouTube. La resta, els articles següents.
+    var top=[], video=0;
+    for(var i=0;i<posts.length && top.length<3;i++){
+      if(posts[i].categoria==='video'){ if(video) continue; video++; }
+      top.push(posts[i]);
+    }
     grid.innerHTML=top.map(function(p){
       var cat=lang==='ca'?(CATS_CA[p.categoria]||p.categoria):(CATS_ES[p.categoria]||p.categoria);
       var title=lang==='ca'?(p.titol_ca||p.titol_es):p.titol_es;
