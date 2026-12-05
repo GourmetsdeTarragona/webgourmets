@@ -262,7 +262,7 @@ const entrades = publicats.map(p => `  <url>\n    <loc>${DOMINI}/entrades/${p.sl
    va aqui i no als articles. Search Console deia dels articles que el video
    era contingut complementari de la pagina i no els indexava. */
 const VIDEOS = fs.existsSync(path.join(REPO, 'data/videos.json'))
-  ? JSON.parse(llegeix('data/videos.json')).videos : [];
+  ? JSON.parse(llegeix('data/videos.json')).videos.filter(v => v.data <= AVUI) : [];
 const pagsVideo = [];
 if (VIDEOS.length) {
   const ultim = VIDEOS.map(v => v.data_mod || v.data).sort().pop();

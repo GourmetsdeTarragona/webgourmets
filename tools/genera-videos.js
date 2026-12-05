@@ -22,6 +22,8 @@ const REPO = path.resolve(__dirname, '..');
 const DOMINI = 'https://www.gourmetsdetarragona.com';
 const PLANTILLA = 'entrades/legionaris-tarraco.html';
 const DRY = process.argv.includes('--dry');
+const argAvui = (process.argv.find(a => a.startsWith('--avui=')) || '').split('=')[1];
+const AVUI = argAvui || new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
 
 const llegeix = f => fs.readFileSync(path.join(REPO, f), 'utf8').replace(/\r\n/g, '\n');
 const existeix = f => fs.existsSync(path.join(REPO, f));
@@ -30,7 +32,11 @@ const t = (cls, es, ca, tag = 'span', extra = '') =>
   `<${tag} class="t${cls ? ' ' + cls : ''}"${extra} data-es="${esc(es)}" data-ca="${esc(ca)}">${esc(es)}</${tag}>`;
 
 const DADES = JSON.parse(llegeix('data/videos.json'));
-const VIDEOS = DADES.videos;
+/* Amb data futura queda PROGRAMAT: la pagina no es genera fins aquell dia, perque
+   si no apuntaria a un video que encara esta ocult a YouTube. */
+const TOTS = DADES.videos;
+const VIDEOS = TOTS.filter(v => v.data <= AVUI);
+const PROGRAMATS = TOTS.filter(v => v.data > AVUI);
 
 /* ── 1. Peces comunes, agafades de l'article plantilla ── */
 const base = llegeix(PLANTILLA);
@@ -343,6 +349,7 @@ for (const v of VIDEOS) {
 }
 if (!DRY) fs.writeFileSync(path.join(REPO, 'videos', 'index.html'), index());
 
-console.log(`${DRY ? 'Simulació: ' : ''}${fets} pàgines de vídeo + l'índex videos/index.html`);
+console.log(`${DRY ? 'Simulació: ' : ''}${fets} pàgines de vídeo + l'índex videos/index.html  (data: ${AVUI})`);
+PROGRAMATS.forEach(v => console.log(`  programat ${v.data}  ${v.slug}  (encara no es genera)`));
 if (senseCaps.length) console.log('  sense capítols (normal si el vídeo no en té): ' + senseCaps.join(', '));
 if (!DRY) console.log('Passa després: node tools/publica-blog.js (hi refà el sitemap)');

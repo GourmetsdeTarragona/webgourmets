@@ -2,6 +2,21 @@
   "_ajuda": "Font única de les pàgines de vídeo (videos/*.html). Les genera 'node tools/genera-videos.js'; publica-blog.js hi llegeix els <video:video> del sitemap. Els 'caps' (capítols) surten dels articles: no cal escriure'ls a mà, els omple genera-videos.js quan l'article té el bloc .ev-caps. Cada episodi nou: afegir-lo aquí i tornar a passar els dos scripts.",
   "videos": [
     {
+      "slug": "pirates-corsaris",
+      "id": "XDPWfyPOlFk",
+      "durada": "PT25M8S",
+      "data": "2026-12-06",
+      "thumb": "assets/img/video/pirates-corsaris.jpg",
+      "titol_es": "Qué comían los piratas",
+      "titol_ca": "Què menjaven els pirates",
+      "titol_seo_es": "Qué comían los piratas",
+      "titol_seo_ca": "Què menjaven els pirates",
+      "entradeta_es": "Ni ron ni loros: bizcocho con gusanos, habas y tocino.",
+      "entradeta_ca": "Ni rom ni lloros: bescuit amb cucs, faves i cansalada.",
+      "descripcio_es": "Veinte comidas de la vida a bordo, de Salou a Argel y al Caribe. El bizcocho pasaba meses en sacos y se llenaba de gusanos; con las migas del fondo se hacía la mazamorra. El ron no aparece hasta 1650 en Barbados, así que los corsarios del siglo XVI no lo bebían. Y la barbacoa viene del taíno, no de los piratas.",
+      "descripcio_ca": "Vint menjars de la vida a bord, de Salou a Alger i al Carib. El bescuit passava mesos en sacs i s'omplia de cucs; amb les engrunes del fons es feia la mazamorra. El rom no apareix fins al 1650 a Barbados, així que els corsaris del segle XVI no en bevien. I la barbacoa ve del taïno, no dels pirates."
+    },
+    {
       "slug": "legionaris-tarraco",
       "id": "A_XGBBXQ_Z4",
       "durada": "PT13M15S",
@@ -124,15 +139,60 @@
       "descripcio_es": "Ceferino Carrión salió de Santander sin nada, pasó por Nueva York y acabó montando en Hollywood el restaurante donde comían las estrellas. Con ese dinero compró una viña en Torrelavit, y su vino terminó sirviéndose en la Casa Blanca. Seis minutos de una vida que parece inventada y no lo es.",
       "descripcio_ca": "Ceferino Carrión va sortir de Santander sense res, va passar per Nova York i va acabar muntant a Hollywood el restaurant on menjaven les estrelles. Amb aquells diners va comprar una vinya a Torrelavit, i el seu vi va acabar servint-se a la Casa Blanca. Sis minuts d'una vida que sembla inventada i no ho és.",
       "caps": [
-        [0, "0:00", "Prólogo", "Pròleg"],
-        [44, "0:44", "I. Santander, 1941", "I. Santander, 1941"],
-        [76, "1:16", "II. La huida", "II. La fugida"],
-        [100, "1:40", "III. Nueva York", "III. Nova York"],
-        [142, "2:22", "IV. Hollywood", "IV. Hollywood"],
-        [182, "3:02", "V. La Scala", "V. La Scala"],
-        [227, "3:47", "VI. El sueño de una viña", "VI. El somni d'una vinya"],
-        [246, "4:06", "VII. Torrelavit, 1963", "VII. Torrelavit, 1963"],
-        [289, "4:49", "Epílogo", "Epíleg"]
+        [
+          0,
+          "0:00",
+          "Prólogo",
+          "Pròleg"
+        ],
+        [
+          44,
+          "0:44",
+          "I. Santander, 1941",
+          "I. Santander, 1941"
+        ],
+        [
+          76,
+          "1:16",
+          "II. La huida",
+          "II. La fugida"
+        ],
+        [
+          100,
+          "1:40",
+          "III. Nueva York",
+          "III. Nova York"
+        ],
+        [
+          142,
+          "2:22",
+          "IV. Hollywood",
+          "IV. Hollywood"
+        ],
+        [
+          182,
+          "3:02",
+          "V. La Scala",
+          "V. La Scala"
+        ],
+        [
+          227,
+          "3:47",
+          "VI. El sueño de una viña",
+          "VI. El somni d'una vinya"
+        ],
+        [
+          246,
+          "4:06",
+          "VII. Torrelavit, 1963",
+          "VII. Torrelavit, 1963"
+        ],
+        [
+          289,
+          "4:49",
+          "Epílogo",
+          "Epíleg"
+        ]
       ]
     }
   ]
