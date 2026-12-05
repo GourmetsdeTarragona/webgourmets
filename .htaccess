@@ -76,3 +76,14 @@ Options -Indexes
 # ---- 5. Pàgina 404 ----
 # Pàgina pròpia (rutes absolutes, funciona des de qualsevol carpeta)
 ErrorDocument 404 /404.html
+
+# ---- 5. Articles programats (ho genera tools/publica-blog.js: no ho toquis a mà) ----
+# Existeixen al servidor però tornen 404 fins a la seva hora.
+<IfModule mod_rewrite.c>
+# BLOG:AUTO:PROGRAMATS
+  RewriteCond %{TIME} <20261206170000
+  RewriteRule ^entrades/pirates-corsaris\.html$ - [R=404,L]
+  RewriteCond %{TIME} <20261206170000
+  RewriteRule ^videos/pirates-corsaris\.html$ - [R=404,L]
+# /BLOG:AUTO:PROGRAMATS
+</IfModule>

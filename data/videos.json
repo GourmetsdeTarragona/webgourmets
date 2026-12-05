@@ -1,5 +1,5 @@
 {
-  "_ajuda": "Font única de les pàgines de vídeo (videos/*.html). Les genera 'node tools/genera-videos.js'; publica-blog.js hi llegeix els <video:video> del sitemap. Els 'caps' (capítols) surten dels articles: no cal escriure'ls a mà, els omple genera-videos.js quan l'article té el bloc .ev-caps. Cada episodi nou: afegir-lo aquí i tornar a passar els dos scripts.",
+  "_ajuda": "Font única de les pàgines de vídeo (videos/*.html). Les genera 'node tools/genera-videos.js'; publica-blog.js hi llegeix els <video:video> del sitemap. Els 'caps' (capítols) surten dels articles: no cal escriure'ls a mà, els omple genera-videos.js quan l'article té el bloc .ev-caps. Cada episodi nou: afegir-lo aquí i tornar a passar els dos scripts. Amb 'data' futura queda PROGRAMAT: la pagina no es genera. Amb 'hora' (HH:MM) el .htaccess la tapa fins a aquella hora exacta.",
   "videos": [
     {
       "slug": "pirates-corsaris",
@@ -14,7 +14,8 @@
       "entradeta_es": "Ni ron ni loros: bizcocho con gusanos, habas y tocino.",
       "entradeta_ca": "Ni rom ni lloros: bescuit amb cucs, faves i cansalada.",
       "descripcio_es": "Veinte comidas de la vida a bordo, de Salou a Argel y al Caribe. El bizcocho pasaba meses en sacos y se llenaba de gusanos; con las migas del fondo se hacía la mazamorra. El ron no aparece hasta 1650 en Barbados, así que los corsarios del siglo XVI no lo bebían. Y la barbacoa viene del taíno, no de los piratas.",
-      "descripcio_ca": "Vint menjars de la vida a bord, de Salou a Alger i al Carib. El bescuit passava mesos en sacs i s'omplia de cucs; amb les engrunes del fons es feia la mazamorra. El rom no apareix fins al 1650 a Barbados, així que els corsaris del segle XVI no en bevien. I la barbacoa ve del taïno, no dels pirates."
+      "descripcio_ca": "Vint menjars de la vida a bord, de Salou a Alger i al Carib. El bescuit passava mesos en sacs i s'omplia de cucs; amb les engrunes del fons es feia la mazamorra. El rom no apareix fins al 1650 a Barbados, així que els corsaris del segle XVI no en bevien. I la barbacoa ve del taïno, no dels pirates.",
+      "hora": "17:00"
     },
     {
       "slug": "legionaris-tarraco",

@@ -10,7 +10,8 @@
     "resum_es": "El bizcocho de la galera se llenaba de gusanos, el ron todavía no existía y la barbacoa viene del taíno. Veinte comidas a bordo, de Salou a Argel y al Caribe.",
     "resum_ca": "El bescuit de la galera s'omplia de cucs, el rom encara no existia i la barbacoa ve del taïno. Vint menjars a bord, de Salou a Alger i al Carib.",
     "img": "assets/img/video/pirates-corsaris-card.jpg",
-    "min_lectura": 7
+    "min_lectura": 7,
+    "hora": "17:00"
   },
   {
     "slug": "iberos-calafell",

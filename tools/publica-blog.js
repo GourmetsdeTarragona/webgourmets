@@ -278,6 +278,37 @@ if (entrades.some(u => u.includes('<video:video>')) && !sm.includes('xmlns:video
 }
 escriu('sitemap.xml', sm);
 
+/* ── 10b. Candau dels programats al .htaccess ──
+   Un article programat JA existeix com a fitxer: si es puja per FTP abans
+   d'hora, qualsevol amb l'adreça el veuria. Aquestes regles fan que torni
+    404 fins al minut exacte, així es pot pujar tot quan convingui.
+   El bloc es regenera sencer cada vegada: quan passa la data, desapareix. */
+const VIDEOS_TOTS = fs.existsSync(path.join(REPO, 'data/videos.json'))
+  ? JSON.parse(llegeix('data/videos.json')).videos : [];
+function quanSurt(x) { return x.data.replace(/-/g, '') + (x.hora || '00:00').replace(':', '') + '00'; }
+const candaus = [
+  ...programats.map(p => ['entrades/' + p.slug + '.html', quanSurt(p)]),
+  ...VIDEOS_TOTS.filter(v => v.data > AVUI).map(v => ['videos/' + v.slug + '.html', quanSurt(v)]),
+];
+let ht = llegeix('.htaccess').replace(/\r\n/g, '\n');
+const HT_A = '# BLOG:AUTO:PROGRAMATS', HT_B = '# /BLOG:AUTO:PROGRAMATS';
+const htNou = candaus.length
+  ? candaus.map(([ruta, quan]) =>
+      '  RewriteCond %{TIME} <' + quan + '\n  RewriteRule ^' + ruta.replace('.', '\\.') + '$ - [R=404,L]').join('\n')
+  : '  # (cap article programat ara mateix)';
+if (ht.includes(HT_A) && ht.includes(HT_B)) {
+  ht = ht.slice(0, ht.indexOf(HT_A) + HT_A.length) + '\n' + htNou + '\n' + ht.slice(ht.indexOf(HT_B));
+} else {
+  ht = ht.trimEnd() + '\n\n# ---- 5. Articles programats (ho genera tools/publica-blog.js: no ho toquis a mà) ----\n'
+    + '# Existeixen al servidor però tornen 404 fins a la seva hora.\n'
+    + '<IfModule mod_rewrite.c>\n' + HT_A + '\n' + htNou + '\n' + HT_B + '\n</IfModule>\n';
+}
+escriu('.htaccess', ht);
+if (candaus.length) {
+  console.log('Candau al .htaccess (puja .htaccess!):');
+  candaus.forEach(([r, q]) => console.log('  ' + r + '  fins a ' + q.slice(6, 8) + '/' + q.slice(4, 6) + ' ' + q.slice(8, 10) + ':' + q.slice(10, 12)));
+}
+
 /* ── 11. Articles: molles de pa, bloc final comú i neteja de peces antigues ──
    Tot va entre marcadors <!-- BLOG:AUTO:MIGES --> i <!-- BLOG:AUTO:FINAL -->: es pot tornar a executar
    sempre. El text de cada article no es toca. */
