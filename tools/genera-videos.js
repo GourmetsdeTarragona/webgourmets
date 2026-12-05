@@ -349,6 +349,12 @@ for (const v of VIDEOS) {
 }
 if (!DRY) fs.writeFileSync(path.join(REPO, 'videos', 'index.html'), index());
 
+/* Si una pàgina programada ja existia (p. ex. generada amb --avui per provar),
+   s'esborra: no ha d'estar al servidor abans d'hora. */
+for (const v of PROGRAMATS) {
+  const f = path.join(REPO, 'videos', v.slug + '.html');
+  if (fs.existsSync(f) && !DRY) { fs.unlinkSync(f); console.log('  esborrada la pàgina programada videos/' + v.slug + '.html'); }
+}
 console.log(`${DRY ? 'Simulació: ' : ''}${fets} pàgines de vídeo + l'índex videos/index.html  (data: ${AVUI})`);
 PROGRAMATS.forEach(v => console.log(`  programat ${v.data}  ${v.slug}  (encara no es genera)`));
 if (senseCaps.length) console.log('  sense capítols (normal si el vídeo no en té): ' + senseCaps.join(', '));
