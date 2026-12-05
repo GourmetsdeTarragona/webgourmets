@@ -143,8 +143,13 @@ function targeta(u, eager, aPortada) {
 }
 
 /* ── 4. Portada: destacat + imprescindibles + 3 recents ── */
-const destacat = (CONFIG.destacat && UNITATS.find(u => u.membres.some(m => m.slug === CONFIG.destacat))) || UNITATS[0];
-const secundaris = UNITATS.filter(u => u !== destacat).slice(0, 3);
+/* Els articles de vídeo existeixen pel SEO, però no han de dominar el blog:
+   només es veuen entrant per la pestanya «Vídeos» o buscant. Les targetes
+   sí que són a l'HTML (amagades), així Google les segueix igual. */
+const esVideo = u => u.principal.categoria === 'video';
+const GENERALS = UNITATS.filter(u => !esVideo(u));
+const destacat = (CONFIG.destacat && UNITATS.find(u => u.membres.some(m => m.slug === CONFIG.destacat))) || GENERALS[0] || UNITATS[0];
+const secundaris = GENERALS.filter(u => u !== destacat).slice(0, 3);
 const imprescindibles = (CONFIG.imprescindibles || []).map(s => POSTS.find(p => p.slug === s)).filter(p => p && p.data <= AVUI).slice(0, 5);
 
 function blocPortada() {
@@ -174,7 +179,7 @@ ${secundaris.map(u => targeta(u, true)).join('\n')}
 
 /* ── 5. Filtres amb recompte ── */
 function blocFiltres() {
-  const n = id => id === 'tots' ? UNITATS.length : UNITATS.filter(u => u.filtre === id).length;
+  const n = id => id === 'tots' ? GENERALS.length : UNITATS.filter(u => u.filtre === id).length;
   return FILTRES.map(f => `      <button type="button" class="filtre${f.id === 'tots' ? ' actiu' : ''}" data-f="${f.id}" aria-pressed="${f.id === 'tots'}"><span class="t" data-es="${esc(f.es)}" data-ca="${esc(f.ca)}">${esc(f.es)}</span><span class="filtre-n">${n(f.id)}</span></button>`).join('\n');
 }
 
@@ -188,7 +193,7 @@ let blog = llegeix('pages/blog.html');
 blog = substitueixBloc(blog, 'FILTRES', blocFiltres(), 'blog.html');
 blog = substitueixBloc(blog, 'PORTADA', blocPortada(), 'blog.html');
 blog = substitueixBloc(blog, 'GRAELLA', blocGraella(), 'blog.html');
-blog = blog.replace(/data-total="\d+"/g, `data-total="${UNITATS.length}"`);
+blog = blog.replace(/data-total="\d+"/g, `data-total="${GENERALS.length}"`);
 escriu('pages/blog.html', blog);
 
 /* ── 8. Dades per a la portada del web ── */

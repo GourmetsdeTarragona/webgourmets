@@ -523,13 +523,9 @@
   function renderCards(posts, lang){
     var grid=document.getElementById('blog-preview-grid');
     if(!grid)return;
-    // Com a molt un article de vídeo: si no, els tres darrers serien del canal
-    // i la portada semblaria YouTube. La resta, els articles següents.
-    var top=[], video=0;
-    for(var i=0;i<posts.length && top.length<3;i++){
-      if(posts[i].categoria==='video'){ if(video) continue; video++; }
-      top.push(posts[i]);
-    }
+    // Els articles de vídeo no surten a la portada: hi són pel SEO i són
+    // d'interès més particular. S'hi arriba per la pestanya Vídeos.
+    var top=posts.filter(function(p){return p.categoria!=='video';}).slice(0,3);
     grid.innerHTML=top.map(function(p){
       var cat=lang==='ca'?(CATS_CA[p.categoria]||p.categoria):(CATS_ES[p.categoria]||p.categoria);
       var title=lang==='ca'?(p.titol_ca||p.titol_es):p.titol_es;
