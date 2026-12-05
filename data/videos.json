@@ -2,6 +2,20 @@
   "_ajuda": "Font única de les pàgines de vídeo (videos/*.html). Les genera 'node tools/genera-videos.js'; publica-blog.js hi llegeix els <video:video> del sitemap. Els 'caps' (capítols) surten dels articles: no cal escriure'ls a mà, els omple genera-videos.js quan l'article té el bloc .ev-caps. Cada episodi nou: afegir-lo aquí i tornar a passar els dos scripts. Amb 'data' futura queda PROGRAMAT: la pagina no es genera. Amb 'hora' (HH:MM) el .htaccess la tapa fins a aquella hora exacta.",
   "videos": [
     {
+      "slug": "plats-oblidats",
+      "id": "JUjlBXVrUnc",
+      "durada": "PT17M55S",
+      "data": "2026-12-13",
+      "hora": "17:00",
+      "thumb": "assets/img/video/plats-oblidats.jpg",
+      "titol_es": "Platos que ya nadie cocina",
+      "titol_ca": "Plats que ja ningú cuina",
+      "entradeta_es": "Quince recetas de la abuela que se están perdiendo en Tarragona y el Ebro.",
+      "entradeta_ca": "Quinze receptes de l'àvia que s'estan perdent a Tarragona i l'Ebre.",
+      "descripcio_es": "Del bull de atún de Torredembarra al bou i arròs de Reus, que hace un siglo ya solo cocinaba una familia. El pescado de roca que nadie compraba, el xapadillo del Delta, las paracotes que se comían en el descanso de la jota, las tres arengadas del desayuno de vendimia y los guisos de la matanza. Quince platos, con fuentes.",
+      "descripcio_ca": "Del bull de tonyina de Torredembarra al bou i arròs de Reus, que fa un segle ja només cuinava una família. El peix de roca que ningú no comprava, el xapadillo del Delta, les paracotes que es menjaven al descans de la jota, les tres arengades de l'esmorzar de verema i els guisats de la matança. Quinze plats, amb fonts."
+    },
+    {
       "slug": "pirates-corsaris",
       "id": "XDPWfyPOlFk",
       "durada": "PT25M8S",

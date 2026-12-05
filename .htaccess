@@ -83,6 +83,10 @@ ErrorDocument 404 /404.html
 # BLOG:AUTO:PROGRAMATS
   RewriteCond %{TIME} <20261206170000
   RewriteRule ^entrades/pirates-corsaris\.html$ - [R=404,L]
+  RewriteCond %{TIME} <20261213170000
+  RewriteRule ^entrades/plats-oblidats\.html$ - [R=404,L]
+  RewriteCond %{TIME} <20261213170000
+  RewriteRule ^videos/plats-oblidats\.html$ - [R=404,L]
   RewriteCond %{TIME} <20261206170000
   RewriteRule ^videos/pirates-corsaris\.html$ - [R=404,L]
 # /BLOG:AUTO:PROGRAMATS

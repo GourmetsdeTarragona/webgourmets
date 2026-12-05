@@ -1,5 +1,19 @@
 [
   {
+    "slug": "plats-oblidats",
+    "categoria": "video",
+    "data": "2026-12-13",
+    "hora": "17:00",
+    "titol_es": "Platos que ya nadie cocina",
+    "titol_ca": "Plats que ja ningú cuina",
+    "subtitol_es": "Quince recetas de la abuela que se están perdiendo",
+    "subtitol_ca": "Quinze receptes de l'àvia que s'estan perdent",
+    "resum_es": "Del bull de atún de Torredembarra al bou i arròs de Reus, que hace un siglo ya solo cocinaba una familia. Quince platos de la barca, la vendimia y la matanza.",
+    "resum_ca": "Del bull de tonyina de Torredembarra al bou i arròs de Reus, que fa un segle ja només cuinava una família. Quinze plats de la barca, la verema i la matança.",
+    "img": "assets/img/video/plats-oblidats-card.jpg",
+    "min_lectura": 6
+  },
+  {
     "slug": "pirates-corsaris",
     "categoria": "video",
     "data": "2026-12-06",
