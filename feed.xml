@@ -5,8 +5,18 @@
     <link>https://www.gourmetsdetarragona.com/pages/blog.html</link>
     <description>Crónicas de restaurantes, vinos, producto y cultura gastronómica del Camp de Tarragona.</description>
     <language>es-ES</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://www.gourmetsdetarragona.com/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Qué comían los reyes — Ocho raciones por ley, y nadie se las comía</title>
+      <link>https://www.gourmetsdetarragona.com/entrades/reis-medievals.html</link>
+      <guid>https://www.gourmetsdetarragona.com/entrades/reis-medievals.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0100</pubDate>
+      <category>Un gourmet en el tiempo</category>
+      <description>Siete kilos de pan y seis de carne al día para una sola persona. Sin tenedor, con el pan por plato y azúcar sobre la carne: la mesa de Pere el Cerimoniós en 1380.</description>
+      <media:content url="https://www.gourmetsdetarragona.com/assets/img/video/reis-medievals-card.jpg" medium="image"/>
+    </item>
 
     <item>
       <title>Qué comían los piratas — Ni ron ni loros: bizcocho con gusanos, habas y tocino</title>

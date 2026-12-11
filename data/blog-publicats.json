@@ -1,5 +1,17 @@
 [
   {
+    "slug": "reis-medievals",
+    "categoria": "video",
+    "data": "2026-12-09",
+    "titol_es": "Qué comían los reyes",
+    "titol_ca": "Què menjaven els reis",
+    "resum_es": "Siete kilos de pan y seis de carne al día para una sola persona. Sin tenedor, con el pan por plato y azúcar sobre la carne: la mesa de Pere el Cerimoniós en 1380.",
+    "resum_ca": "Set quilos de pa i sis de carn al dia per a una sola persona. Sense forquilla, amb el pa per plat i sucre sobre la carn: la taula de Pere el Cerimoniós el 1380.",
+    "img": "assets/img/video/reis-medievals-card.jpg",
+    "min_lectura": 7,
+    "color_bg": "#122850"
+  },
+  {
     "slug": "pirates-corsaris",
     "categoria": "video",
     "data": "2026-12-06",
