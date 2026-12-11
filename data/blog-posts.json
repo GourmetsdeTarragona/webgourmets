@@ -14,6 +14,48 @@
     "hora": "17:00"
   },
   {
+    "slug": "sopar-mallorca",
+    "categoria": "video",
+    "data": "2026-12-08",
+    "titol_es": "La cena que conquistó Mallorca",
+    "titol_ca": "El sopar que va conquerir Mallorca",
+    "subtitol_es": "Tarragona, noviembre de 1228",
+    "subtitol_ca": "Tarragona, novembre de 1228",
+    "resum_es": "Un rey de veinte años cena en casa de un mercader de Tarragona y pregunta qué tierra es Mallorca. Diez meses después salen más de 150 naves. La cena estaba preparada.",
+    "resum_ca": "Un rei de vint anys sopa a casa d'un mercader de Tarragona i pregunta quina terra és Mallorca. Deu mesos després salpen més de 150 naus. El sopar estava preparat.",
+    "img": "assets/img/video/sopar-mallorca-card.jpg",
+    "min_lectura": 6,
+    "hora": "17:00"
+  },
+  {
+    "slug": "gladiadors-tarraco",
+    "categoria": "video",
+    "data": "2026-12-02",
+    "titol_es": "Qué comían los gladiadores",
+    "titol_ca": "Què menjaven els gladiadors",
+    "subtitol_es": "Cebada, habas y un cuenco de ceniza",
+    "subtitol_ca": "Ordi, faves i un bol de cendra",
+    "resum_es": "Los llamaban «los hombres de cebada». Comían como los pobres de su tiempo, y después de combatir se bebían la lejía de ceniza con que se lavaba la ropa.",
+    "resum_ca": "Els deien «els homes d'ordi». Menjaven com els pobres del seu temps, i després de combatre es bevien el lleixiu de cendra amb què es rentava la roba.",
+    "img": "assets/img/video/gladiadors-tarraco-card.jpg",
+    "min_lectura": 7,
+    "hora": "17:00"
+  },
+  {
+    "slug": "siurana-oli",
+    "categoria": "video",
+    "data": "2026-12-01",
+    "titol_es": "Siurana",
+    "titol_ca": "Siurana",
+    "subtitol_es": "Donde se acabó al-Ándalus en Cataluña, y el aceite que quedó",
+    "subtitol_ca": "On es va acabar al-Àndalus a Catalunya, i l'oli que hi va quedar",
+    "resum_es": "Grano, agua y aceite: la despensa de un asedio. Un conde regaló el castillo sin haberlo conquistado, la reina que saltó al vacío es leyenda, y el aceite sigue aquí.",
+    "resum_ca": "Gra, aigua i oli: el rebost d'un setge. Un comte va regalar el castell sense haver-lo conquerit, la reina que va saltar al buit és llegenda, i l'oli hi continua.",
+    "img": "assets/img/video/siurana-oli-card.jpg",
+    "min_lectura": 4,
+    "hora": "17:00"
+  },
+  {
     "slug": "sopar-nadal-2026",
     "categoria": "event",
     "data": "2026-11-27",

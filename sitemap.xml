@@ -61,8 +61,26 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://www.gourmetsdetarragona.com/entrades/sopar-mallorca.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://www.gourmetsdetarragona.com/entrades/pirates-corsaris.html</loc>
     <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.gourmetsdetarragona.com/entrades/gladiadors-tarraco.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.gourmetsdetarragona.com/entrades/siurana-oli.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -431,6 +449,20 @@
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://www.gourmetsdetarragona.com/assets/img/video/reis-medievals.jpg</video:thumbnail_loc>
+      <video:title>Qué comían los reyes en la Edad Media</video:title>
+      <video:description>Las Ordinacions de Pere el Cerimoniós fijaban para el rey ocho raciones de comida: unos siete kilos de pan y seis de carne al día. Nadie se las comía. Sin tenedor, con el pan por plato, azúcar sobre la carne y un catador que probaba cada plato antes que él. La mesa de un rey de la Corona de Aragón en 1380, y el viaje de los restos reales de Poblet a la catedral de Tarragona.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/F9A15HNv_-g</video:player_loc>
+      <video:duration>1044</video:duration>
+      <video:publication_date>2026-12-09</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.gourmetsdetarragona.com/videos/sopar-mallorca.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/videos/pirates-corsaris.html</loc>
@@ -445,6 +477,26 @@
       <video:duration>1508</video:duration>
       <video:publication_date>2026-12-06</video:publication_date>
     </video:video>
+  </url>
+  <url>
+    <loc>https://www.gourmetsdetarragona.com/videos/gladiadors-tarraco.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://www.gourmetsdetarragona.com/assets/img/video/gladiadors-tarraco.jpg</video:thumbnail_loc>
+      <video:title>Qué comían los gladiadores romanos</video:title>
+      <video:description>A los gladiadores los llamaban hordearii, los hombres de cebada. Comían cebada y habas, prácticamente lo mismo que la gente corriente, y después de combatir bebían agua de ceniza como remedio. Lo cuenta Plinio el Viejo, lo vigilaba Galeno y el análisis de los huesos de Éfeso lo confirmó en 2014. Desde el anfiteatro de Tarraco, el único con vistas al Mediterráneo.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/EgJtx_QFTg8</video:player_loc>
+      <video:duration>1029</video:duration>
+      <video:publication_date>2026-12-02</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.gourmetsdetarragona.com/videos/siurana-oli.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/videos/legionaris-tarraco.html</loc>

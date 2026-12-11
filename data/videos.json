@@ -31,6 +31,21 @@
       "descripcio_ca": "Les Ordinacions de Pere el Cerimoniós fixaven per al rei vuit racions de menjar: uns set quilos de pa i sis de carn al dia. Ningú se les menjava. Sense forquilla, amb el pa per plat, sucre sobre la carn i un tastador que ho tastava tot abans que ell. La taula d'un rei de la Corona d'Aragó el 1380, i el viatge de les restes reials de Poblet a la catedral de Tarragona."
     },
     {
+      "slug": "sopar-mallorca",
+      "id": "VbOdLg7UgAI",
+      "durada": "PT9M59S",
+      "data": "2026-12-08",
+      "thumb": "assets/img/video/sopar-mallorca.jpg",
+      "titol_es": "La cena de Tarragona que conquistó Mallorca",
+      "titol_ca": "El sopar de Tarragona que va conquerir Mallorca",
+      "titol_seo_es": "La cena que conquistó Mallorca",
+      "titol_seo_ca": "El sopar que va conquerir Mallorca",
+      "entradeta_es": "Tarragona, noviembre de 1228.",
+      "entradeta_ca": "Tarragona, novembre de 1228.",
+      "descripcio_es": "Jaume I, con veinte años, cena en casa del mercader Pere Martell, en Tarragona, y pregunta qué tierra es Mallorca. Al acabar la cena sus nobles le proponen conquistarla, y diez meses después salen más de 150 naves de Salou, Cambrils y Tarragona. Pero la decisión ya estaba tomada un mes antes: fue una cena para reclutar.",
+      "descripcio_ca": "Jaume I, amb vint anys, sopa a casa del mercader Pere Martell, a Tarragona, i pregunta quina terra és Mallorca. En acabar el sopar els seus nobles li proposen conquerir-la, i deu mesos després salpen més de 150 naus de Salou, Cambrils i Tarragona. Però la decisió ja estava presa un mes abans: va ser un sopar per reclutar."
+    },
+    {
       "slug": "pirates-corsaris",
       "id": "XDPWfyPOlFk",
       "durada": "PT25M8S",
@@ -45,6 +60,36 @@
       "descripcio_es": "Veinte comidas de la vida a bordo, de Salou a Argel y al Caribe. El bizcocho pasaba meses en sacos y se llenaba de gusanos; con las migas del fondo se hacía la mazamorra. El ron no aparece hasta 1650 en Barbados, así que los corsarios del siglo XVI no lo bebían. Y la barbacoa viene del taíno, no de los piratas.",
       "descripcio_ca": "Vint menjars de la vida a bord, de Salou a Alger i al Carib. El bescuit passava mesos en sacs i s'omplia de cucs; amb les engrunes del fons es feia la mazamorra. El rom no apareix fins al 1650 a Barbados, així que els corsaris del segle XVI no en bevien. I la barbacoa ve del taïno, no dels pirates.",
       "hora": "17:00"
+    },
+    {
+      "slug": "gladiadors-tarraco",
+      "id": "EgJtx_QFTg8",
+      "durada": "PT17M9S",
+      "data": "2026-12-02",
+      "thumb": "assets/img/video/gladiadors-tarraco.jpg",
+      "titol_es": "Qué comían los gladiadores romanos",
+      "titol_ca": "Què menjaven els gladiadors romans",
+      "titol_seo_es": "Qué comían los gladiadores",
+      "titol_seo_ca": "Què menjaven els gladiadors",
+      "entradeta_es": "Cebada, habas y un cuenco de ceniza.",
+      "entradeta_ca": "Ordi, faves i un bol de cendra.",
+      "descripcio_es": "A los gladiadores los llamaban hordearii, los hombres de cebada. Comían cebada y habas, prácticamente lo mismo que la gente corriente, y después de combatir bebían agua de ceniza como remedio. Lo cuenta Plinio el Viejo, lo vigilaba Galeno y el análisis de los huesos de Éfeso lo confirmó en 2014. Desde el anfiteatro de Tarraco, el único con vistas al Mediterráneo.",
+      "descripcio_ca": "Als gladiadors els deien hordearii, els homes d'ordi. Menjaven ordi i faves, pràcticament el mateix que la gent corrent, i després de combatre bevien aigua de cendra com a remei. Ho explica Plini el Vell, ho vigilava Galè i l'anàlisi dels ossos d'Efes ho va confirmar el 2014. Des de l'amfiteatre de Tàrraco, l'únic amb vistes al Mediterrani."
+    },
+    {
+      "slug": "siurana-oli",
+      "id": "cyIox8VFuyQ",
+      "durada": "PT4M18S",
+      "data": "2026-12-01",
+      "thumb": "assets/img/video/siurana-oli.jpg",
+      "titol_es": "Siurana: donde se acabó al-Ándalus en Cataluña",
+      "titol_ca": "Siurana: on es va acabar al-Àndalus a Catalunya",
+      "titol_seo_es": "Siurana y el aceite de al-Ándalus",
+      "titol_seo_ca": "Siurana i l'oli d'al-Àndalus",
+      "entradeta_es": "El último castillo andalusí de Cataluña.",
+      "entradeta_ca": "L'últim castell andalusí de Catalunya.",
+      "descripcio_es": "Siurana, en el Priorat, fue el último reducto andalusí de Cataluña: cayó entre 1153 y 1154, después de Tortosa y de Lleida. Los arqueólogos encontraron silos, cisternas y un pequeño molino de aceite en el castillo. El conde lo había regalado en 1146 sin haberlo conquistado. La reina que saltó al vacío es leyenda; el aceite de arbequina sigue aquí.",
+      "descripcio_ca": "Siurana, al Priorat, va ser l'últim reducte andalusí de Catalunya: va caure entre 1153 i 1154, després de Tortosa i de Lleida. Els arqueòlegs hi van trobar sitges, cisternes i un petit molí d'oli al castell. El comte l'havia regalat el 1146 sense haver-lo conquerit. La reina que va saltar al buit és llegenda; l'oli d'arbequina hi continua."
     },
     {
       "slug": "legionaris-tarraco",
