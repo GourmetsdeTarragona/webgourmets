@@ -1,5 +1,18 @@
 [
   {
+    "slug": "sopar-nadal-2026",
+    "categoria": "event",
+    "data": "2026-11-27",
+    "titol_es": "El año se cierra en la mesa",
+    "titol_ca": "L'any es tanca a taula",
+    "subtitol_es": "La Cena de Navidad 2026, en L'Orangerie de Clos Barenys",
+    "subtitol_ca": "El Sopar de Nadal 2026, a L'Orangerie de Clos Barenys",
+    "resum_es": "Ocho restaurantes visitados y, al final, una noche del 27 de noviembre bajo las vigas de una masía de Vila-seca. Carxofa a la carbonara, romesquet mariner o filet de vedella.",
+    "resum_ca": "Vuit restaurants visitats i, al final, una nit del 27 de novembre sota les bigues d'una masia de Vila-seca. Carxofa a la carbonara, romesquet mariner o filet de vedella.",
+    "img": "assets/img/nadal-2026/sala.jpg",
+    "min_lectura": 5
+  },
+  {
     "slug": "plats-oblidats",
     "categoria": "video",
     "data": "2026-12-13",

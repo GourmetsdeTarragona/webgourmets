@@ -1,5 +1,29 @@
 [
   {
+    "slug": "pirates-corsaris",
+    "categoria": "video",
+    "data": "2026-12-06",
+    "titol_es": "Qué comían los piratas",
+    "titol_ca": "Què menjaven els pirates",
+    "resum_es": "El bizcocho de la galera se llenaba de gusanos, el ron todavía no existía y la barbacoa viene del taíno. Veinte comidas a bordo, de Salou a Argel y al Caribe.",
+    "resum_ca": "El bescuit de la galera s'omplia de cucs, el rom encara no existia i la barbacoa ve del taïno. Vint menjars a bord, de Salou a Alger i al Carib.",
+    "img": "assets/img/video/pirates-corsaris-card.jpg",
+    "min_lectura": 7,
+    "color_bg": "#122850"
+  },
+  {
+    "slug": "sopar-nadal-2026",
+    "categoria": "event",
+    "data": "2026-11-27",
+    "titol_es": "El año se cierra en la mesa",
+    "titol_ca": "L'any es tanca a taula",
+    "resum_es": "Ocho restaurantes visitados y, al final, una noche del 27 de noviembre bajo las vigas de una masía de Vila-seca. Carxofa a la carbonara, romesquet mariner o filet de vedella.",
+    "resum_ca": "Vuit restaurants visitats i, al final, una nit del 27 de novembre sota les bigues d'una masia de Vila-seca. Carxofa a la carbonara, romesquet mariner o filet de vedella.",
+    "img": "assets/img/nadal-2026/sala.jpg",
+    "min_lectura": 5,
+    "color_bg": "#122850"
+  },
+  {
     "slug": "legionaris-tarraco",
     "categoria": "video",
     "data": "2026-11-25",
