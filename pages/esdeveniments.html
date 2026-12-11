@@ -13,8 +13,8 @@
 
 <!-- ═══════ SEO BÀSIC ═══════ -->
 <title>Eventos · Gourmets de Tarragona — Agenda 2026</title>
-<meta name="description" content="La agenda de Gourmets de Tarragona: las ocho cenas del recorrido 2026, la Cena de Verano, la cata DO Tarragona, la Cena de Navidad y la gala de premios de febrero de 2027.">
-<meta name="keywords" content="esdeveniments gourmets tarragona, agenda gourmets, tast vins do tarragona, sopar estiu, sopar nadal, gala premis gastronia bacus">
+<meta name="description" content="La agenda de Gourmets de Tarragona: las ocho cenas del recorrido 2026, la Cena de Verano, la Cena de Navidad y la gala de premios de febrero de 2027.">
+<meta name="keywords" content="esdeveniments gourmets tarragona, agenda gourmets, sopar estiu, sopar nadal, gala premis gastronia bacus">
 <meta name="author" content="Gourmets de Tarragona">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.gourmetsdetarragona.com/pages/esdeveniments.html">
@@ -365,7 +365,7 @@ function setLang(lang) {
     </div>
 
     <!-- Per actualitzar: canvia la classe «fet» / «ve» i afegeix l'enllaç a la crònica quan n'hi hagi -->
-    <ol class="cal reveal">
+    <ol class="cal reveal" id="cates">
       <li class="fet visita">
         <span class="cal-data t" data-es="Marzo" data-ca="Març">Marzo</span>
         <div class="cal-cos"><span class="cal-tipus t" data-es="Visita 1" data-ca="Visita 1">Visita 1</span><h3>Kema <span>Cambrils</span></h3></div>
@@ -406,20 +406,15 @@ function setLang(lang) {
         <div class="cal-cos"><span class="cal-tipus t" data-es="Visita 7" data-ca="Visita 7">Visita 7</span><h3>El Galliner de l'Antiquari <span>Tarragona</span></h3></div>
         <a class="cal-link t" href="../entrades/galliner-cronica-2026.html" data-es="Crónica →" data-ca="Crònica →">Crónica →</a>
       </li>
-      <li class="ve visita">
-        <span class="cal-data t" data-es="Por confirmar" data-ca="Per confirmar">Por confirmar</span>
-        <div class="cal-cos"><span class="cal-tipus t" data-es="Visita 8" data-ca="Visita 8">Visita 8</span><h3 class="t" data-es="Cierre del recorrido <span>Camp de Tarragona</span>" data-ca="Tancament del recorregut <span>Camp de Tarragona</span>">Cierre del recorrido <span>Camp de Tarragona</span></h3></div>
-        <span class="cal-link cal-proxim t" data-es="Próximamente" data-ca="Properament">Próximamente</span>
+      <li class="fet visita">
+        <span class="cal-data t" data-es="7 noviembre" data-ca="7 novembre">7 noviembre</span>
+        <div class="cal-cos"><span class="cal-tipus t" data-es="Visita 8" data-ca="Visita 8">Visita 8</span><h3>El Pòsit de la Pineda <span>Vila-seca</span></h3></div>
+        <a class="cal-link t" href="../entrades/posit-pineda-cronica-2026.html" data-es="Crónica →" data-ca="Crònica →">Crónica →</a>
       </li>
-      <li class="ve especial" id="cates">
-        <span class="cal-data t" data-es="Por confirmar" data-ca="Per confirmar">Por confirmar</span>
-        <div class="cal-cos"><span class="cal-tipus t" data-es="Cata" data-ca="Tast">Cata</span><h3 class="t" data-es="Cata de vinos DO Tarragona <span>Camp de Tarragona</span>" data-ca="Tast de vins DO Tarragona <span>Camp de Tarragona</span>">Cata de vinos DO Tarragona <span>Camp de Tarragona</span></h3></div>
-        <span class="cal-link cal-proxim t" data-es="Próximamente" data-ca="Properament">Próximamente</span>
-      </li>
-      <li class="ve especial">
-        <span class="cal-data t" data-es="Diciembre" data-ca="Desembre">Diciembre</span>
-        <div class="cal-cos"><span class="cal-tipus t" data-es="Cena especial" data-ca="Sopar especial">Cena especial</span><h3 class="t" data-es="Cena de Navidad <span>Lugar por confirmar</span>" data-ca="Sopar de Nadal <span>Lloc per confirmar</span>">Cena de Navidad <span>Lugar por confirmar</span></h3></div>
-        <span class="cal-link cal-proxim t" data-es="Próximamente" data-ca="Properament">Próximamente</span>
+      <li class="fet especial">
+        <span class="cal-data t" data-es="27 noviembre" data-ca="27 novembre">27 noviembre</span>
+        <div class="cal-cos"><span class="cal-tipus t" data-es="Cena especial" data-ca="Sopar especial">Cena especial</span><h3 class="t" data-es="Cena de Navidad <span>L&#39;Orangerie de Clos Barenys</span>" data-ca="Sopar de Nadal <span>L&#39;Orangerie de Clos Barenys</span>">Cena de Navidad <span>L&#39;Orangerie de Clos Barenys</span></h3></div>
+        <a class="cal-link t" href="../entrades/sopar-nadal-2026.html" data-es="Crónica →" data-ca="Crònica →">Crónica →</a>
       </li>
       <li class="ve gala">
         <span class="cal-data t" data-es="Febrero 2027" data-ca="Febrer 2027">Febrero 2027</span>
@@ -449,17 +444,6 @@ function setLang(lang) {
           <a class="esp-link t" href="../entrades/sopar-estiu-2026.html" data-es="Leer la crónica →" data-ca="Llegir la crònica →">Leer la crónica →</a>
         </div>
       </article>
-
-      <article class="esp reveal reveal-delay-2">
-        <div class="esp-foto"><img src="../assets/img/_thumbs/brumma/cronica/vinos.webp" alt="Vinos de una cata de la asociación" loading="lazy" decoding="async"><span class="esp-badge esp-badge-ve t" data-es="Próximamente" data-ca="Properament">Próximamente</span></div>
-        <div class="esp-cos">
-          <p class="esp-data t" data-es="Fecha por confirmar" data-ca="Data per confirmar">Fecha por confirmar</p>
-          <h3 class="t" data-es="Cata de vinos DO Tarragona" data-ca="Tast de vins DO Tarragona">Cata de vinos DO Tarragona</h3>
-          <p class="t" data-es="Una noche para descubrir los vinos de la DO Tarragona. Fecha y lugar por confirmar." data-ca="Una nit per descobrir els vins de la DO Tarragona. Data i lloc per confirmar.">Una noche para descubrir los vinos de la DO Tarragona. Fecha y lugar por confirmar.</p>
-          <a class="esp-link t" href="newsletter.html" data-es="Avísame →" data-ca="Avisa'm →">Avísame →</a>
-        </div>
-      </article>
-
       <article class="esp reveal reveal-delay-3">
         <div class="esp-foto"><img src="../assets/img/_thumbs/nadal-2026/sala.webp" alt="Sala de L&#39;Orangerie de Clos Barenys durante la Cena de Navidad 2026" loading="lazy" decoding="async"><span class="esp-badge t" data-es="Crónica" data-ca="Crònica">Crónica</span></div>
         <div class="esp-cos">
