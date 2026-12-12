@@ -38,6 +38,10 @@ Options -Indexes
 <IfModule mod_rewrite.c>
   RewriteRule ^entrades/?$ https://www.gourmetsdetarragona.com/pages/blog.html [R=301,L]
   RewriteRule ^entrades/bolets-?$ https://www.gourmetsdetarragona.com/entrades/bolets-muntanyes-prades.html [R=301,L]
+  # Pàgines de /pages/ demanades per error dins /entrades/ (p. ex. entrades/premis.html, 404 vist el 07/12/2026)
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{DOCUMENT_ROOT}/pages/$1 -f
+  RewriteRule ^entrades/([a-z0-9-]+\.html)$ https://www.gourmetsdetarragona.com/pages/$1 [R=301,L]
 </IfModule>
 
 # ---- 4. Memòria cau ----
