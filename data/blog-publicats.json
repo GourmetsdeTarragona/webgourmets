@@ -12,6 +12,18 @@
     "color_bg": "#122850"
   },
   {
+    "slug": "villa-retiro-segona-estrella",
+    "categoria": "noticia",
+    "data": "2026-12-12",
+    "titol_es": "La casa del indiano que ahora vale dos estrellas",
+    "titol_ca": "La casa de l'indià que ara val dues estrelles",
+    "resum_es": "Villa Retiro, en Xerta, es el primer restaurante de la demarcación de Tarragona con dos estrellas Michelin. Como asociación no hemos ido —socios nuestros, sí—, y al reunir la historia descubrimos que a su cocinero ya lo habíamos tenido delante.",
+    "resum_ca": "Villa Retiro, a Xerta, és el primer restaurant de la demarcació de Tarragona amb dues estrelles Michelin. Com a associació no hi hem anat —socis nostres, sí—, i en reunir la història vam descobrir que el seu cuiner ja l'havíem tingut al davant.",
+    "img": "assets/img/villa-retiro/fran-lopez-gala.jpg",
+    "min_lectura": 7,
+    "color_bg": "#122850"
+  },
+  {
     "slug": "reis-medievals",
     "categoria": "video",
     "data": "2026-12-09",
