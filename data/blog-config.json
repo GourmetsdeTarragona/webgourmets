@@ -1,10 +1,10 @@
 {
   "_ajuda": "Configuració del blog. 'destacat': slug de l'article gran de dalt (null = el més recent publicat). 'imprescindibles': fins a 5 slugs, en ordre, per a la llista numerada. Després de canviar-ho: node tools/publica-blog.js El destacat es reserva sempre per a una visita del recorregut (prevision/cronica): fixa'l a ma, perque amb null hi puja l'article mes recent, sigui del tipus que sigui.",
-  "destacat": "posit-pineda-cronica-2026",
+  "destacat": "estrelles-michelin-tarragona",
   "imprescindibles": [
+    "posit-pineda-cronica-2026",
     "que-som-gourmets-tarragona",
     "vino-tarragona",
-    "estrelles-michelin-tarragona",
     "el-romesco",
     "gala-premis-2025"
   ]
