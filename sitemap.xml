@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/pages/blog.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -53,6 +53,12 @@
     <lastmod>2026-05-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.gourmetsdetarragona.com/entrades/terrat-estrella-michelin.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/entrades/reis-medievals.html</loc>
@@ -463,6 +469,14 @@
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://www.gourmetsdetarragona.com/assets/img/video/sopar-mallorca.jpg</video:thumbnail_loc>
+      <video:title>La cena de Tarragona que conquistó Mallorca</video:title>
+      <video:description>Jaume I, con veinte años, cena en casa del mercader Pere Martell, en Tarragona, y pregunta qué tierra es Mallorca. Al acabar la cena sus nobles le proponen conquistarla, y diez meses después salen más de 150 naves de Salou, Cambrils y Tarragona. Pero la decisión ya estaba tomada un mes antes: fue una cena para reclutar.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/VbOdLg7UgAI</video:player_loc>
+      <video:duration>599</video:duration>
+      <video:publication_date>2026-12-08</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/videos/pirates-corsaris.html</loc>
@@ -497,6 +511,14 @@
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://www.gourmetsdetarragona.com/assets/img/video/siurana-oli.jpg</video:thumbnail_loc>
+      <video:title>Siurana: donde se acabó al-Ándalus en Cataluña</video:title>
+      <video:description>Siurana, en el Priorat, fue el último reducto andalusí de Cataluña: cayó entre 1153 y 1154, después de Tortosa y de Lleida. Los arqueólogos encontraron silos, cisternas y un pequeño molino de aceite en el castillo. El conde lo había regalado en 1146 sin haberlo conquistado. La reina que saltó al vacío es leyenda; el aceite de arbequina sigue aquí.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/cyIox8VFuyQ</video:player_loc>
+      <video:duration>258</video:duration>
+      <video:publication_date>2026-12-01</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/videos/legionaris-tarraco.html</loc>

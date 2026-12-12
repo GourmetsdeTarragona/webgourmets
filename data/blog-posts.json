@@ -1,5 +1,18 @@
 [
   {
+    "slug": "terrat-estrella-michelin",
+    "categoria": "noticia",
+    "data": "2026-12-12",
+    "titol_es": "La estrella que faltaba desde 1988",
+    "titol_ca": "L’estrella que faltava des del 1988",
+    "subtitol_es": "El Terrat y Moha Quach",
+    "subtitol_ca": "El Terrat i Moha Quach",
+    "resum_es": "Tarragona no tenía ninguna desde que Sol-Ric perdió la suya en 1988. En mayo cenamos en El Terrat y dejamos escrita la pregunta; Michelin la respondió el 1 de diciembre.",
+    "resum_ca": "Tarragona no en tenia cap des que el Sol-Ric va perdre la seva el 1988. Al maig vam sopar a El Terrat i vam deixar escrita la pregunta; Michelin la va respondre l’1 de desembre.",
+    "img": "assets/img/terrat/quach-estrella.jpg",
+    "min_lectura": 8
+  },
+  {
     "slug": "reis-medievals",
     "categoria": "video",
     "data": "2026-12-09",

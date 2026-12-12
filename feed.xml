@@ -5,8 +5,18 @@
     <link>https://www.gourmetsdetarragona.com/pages/blog.html</link>
     <description>Crónicas de restaurantes, vinos, producto y cultura gastronómica del Camp de Tarragona.</description>
     <language>es-ES</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://www.gourmetsdetarragona.com/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>La estrella que faltaba desde 1988 — El Terrat y Moha Quach</title>
+      <link>https://www.gourmetsdetarragona.com/entrades/terrat-estrella-michelin.html</link>
+      <guid>https://www.gourmetsdetarragona.com/entrades/terrat-estrella-michelin.html</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
+      <category>Actualidad</category>
+      <description>Tarragona no tenía ninguna desde que Sol-Ric perdió la suya en 1988. En mayo cenamos en El Terrat y dejamos escrita la pregunta; Michelin la respondió el 1 de diciembre.</description>
+      <media:content url="https://www.gourmetsdetarragona.com/assets/img/terrat/quach-estrella.jpg" medium="image"/>
+    </item>
 
     <item>
       <title>Qué comían los reyes — Ocho raciones por ley, y nadie se las comía</title>
