@@ -297,14 +297,15 @@
     "slug": "estrelles-michelin-tarragona",
     "categoria": "noticia",
     "data": "2026-10-09",
-    "titol_es": "Las ocho estrellas Michelin",
-    "titol_ca": "Les vuit estrelles Michelin",
-    "subtitol_es": "El mapa de la provincia",
-    "subtitol_ca": "El mapa de la província",
-    "resum_es": "Dónde están, de quién son y por qué la capital no tiene ninguna. Más la que cierra en Salou y se marcha a Andorra.",
-    "resum_ca": "On són, de qui són i per què la capital no en té cap. Més la que tanca a Salou i se'n va a Andorra.",
-    "img": "assets/img/michelin/canbosch.jpg",
-    "min_lectura": 4
+    "titol_es": "Estrellas Michelin en Tarragona 2027",
+    "titol_ca": "Estrelles Michelin a Tarragona 2027",
+    "subtitol_es": "La lista y el mapa de la provincia",
+    "subtitol_ca": "La llista i el mapa de la província",
+    "resum_es": "Nueve estrellas en ocho restaurantes, cinco Bib Gourmand y dieciséis recomendados. Dónde están, de quién son y qué ha cambiado respecto al año pasado.",
+    "resum_ca": "Nou estrelles en vuit restaurants, cinc Bib Gourmand i setze recomanats. On són, de qui són i què ha canviat respecte a l'any passat.",
+    "img": "assets/img/michelin/cambrils-nit.jpg",
+    "min_lectura": 8,
+    "data_mod": "2026-12-12"
   },
   {
     "slug": "que-som-gourmets-tarragona",
