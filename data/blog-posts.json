@@ -881,5 +881,18 @@
     "resum_ca": "Buidasacs i Cambium, Trofeus Gastronia. Cirerets de Mas Alta, Premi Bacus. Una nit de reconeixement al Camp de Tarragona.",
     "img": "assets/img/gala2025/trofeus.jpg",
     "min_lectura": 3
+  },
+  {
+    "slug": "villa-retiro-segona-estrella",
+    "categoria": "noticia",
+    "data": "2026-12-14",
+    "titol_es": "La casa del indiano que ahora vale dos estrellas",
+    "titol_ca": "La casa de l'indià que ara val dues estrelles",
+    "subtitol_es": "Villa Retiro, Fran López y una catedral del vino que ya conocíamos",
+    "subtitol_ca": "Villa Retiro, Fran López i una catedral del vi que ja coneixíem",
+    "resum_es": "Villa Retiro, en Xerta, es el primer restaurante de la demarcación de Tarragona con dos estrellas Michelin. No hemos estado nunca, pero al reunir la historia descubrimos que a su cocinero ya lo habíamos tenido delante.",
+    "resum_ca": "Villa Retiro, a Xerta, és el primer restaurant de la demarcació de Tarragona amb dues estrelles Michelin. No hi hem estat mai, però en reunir la història vam descobrir que el seu cuiner ja l'havíem tingut al davant.",
+    "img": "assets/img/villa-retiro/vr-facana.jpg",
+    "min_lectura": 7
   }
 ]
