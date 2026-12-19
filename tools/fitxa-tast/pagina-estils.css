@@ -1,0 +1,76 @@
+/* ── Pàgina de la fitxa de tast ── */
+@keyframes ftSettle{from{transform:scale(1.08);}to{transform:scale(1);}}
+@keyframes ftReveal{from{clip-path:inset(0 0 100% 0);}to{clip-path:inset(0 0 0% 0);}}
+
+.ft-hero{position:relative;min-height:72vh;display:flex;align-items:flex-end;overflow:hidden;padding:120px 0 0;background:var(--navy-ink);}
+.ft-hero-bg{position:absolute;inset:0;background-image:url('../assets/img/pages/tast-hero.webp');background-size:cover;background-position:center 45%;opacity:.55;animation:ftSettle 2.8s var(--ease-out) both;}
+.ft-hero-grad{position:absolute;inset:0;background:linear-gradient(to right,rgba(11,22,38,.86) 0%,rgba(11,22,38,.5) 58%,rgba(11,22,38,.18) 88%),linear-gradient(to top,rgba(11,22,38,.92) 0%,rgba(11,22,38,.32) 55%,rgba(11,22,38,.22) 100%);}
+.ft-hero-line{position:absolute;left:4%;top:22%;bottom:15%;width:1px;background:linear-gradient(to bottom,transparent,rgba(184,146,74,.4),transparent);animation:ftReveal 1.2s var(--ease-out) .4s both;}
+.ft-hero-inner{position:relative;z-index:2;max-width:860px;margin:0 auto;padding:0 5% 72px;width:100%;}
+.ft-badge{display:inline-block;font-size:var(--fs-xs);letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--gold-light);border:1px solid rgba(184,146,74,.5);padding:7px 16px;margin-bottom:22px;}
+.ft-tit{font-family:var(--font-serif);font-size:clamp(2.7rem,7vw,4.6rem);line-height:1.04;color:#fff;font-weight:600;}
+.ft-sub{font-family:var(--font-serif);font-style:italic;font-size:clamp(1.15rem,2.6vw,1.7rem);color:var(--gold-light);margin-top:10px;line-height:1.25;}
+.ft-entra{font-size:var(--fs-md);font-weight:300;color:rgba(255,255,255,.84);line-height:1.7;margin-top:22px;max-width:620px;}
+
+.ft-wrap{max-width:900px;margin:0 auto;padding:0 5%;}
+.ft-wrap-estret{max-width:720px;}
+.ft-lab{font-size:var(--fs-xs);letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--gold-text);margin-bottom:12px;}
+.ft-h2{font-family:var(--font-serif);font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.14;color:var(--navy-dark);font-weight:600;}
+.ft-h2-clar{color:#fff;}
+.ft-p{font-size:var(--fs-md);font-weight:300;line-height:1.75;color:var(--text);margin-top:16px;}
+
+/* descàrrega */
+.ft-baixa{padding:72px 0 64px;background:var(--white);}
+.ft-botons{display:grid;grid-template-columns:repeat(auto-fit,minmax(252px,1fr));gap:16px;margin-top:30px;}
+.ft-bt{display:flex;align-items:center;gap:14px;padding:18px 20px;border:1px solid var(--border);background:var(--cream);text-decoration:none;transition:background .25s var(--ease-out),border-color .25s var(--ease-out),transform .25s var(--ease-out);}
+.ft-bt:hover,.ft-bt:focus-visible{background:#fff;border-color:var(--gold);transform:translateY(-2px);}
+.ft-bt-1{background:var(--navy-dark);border-color:var(--navy-dark);}
+.ft-bt-1:hover,.ft-bt-1:focus-visible{background:var(--navy-ink);border-color:var(--gold);}
+.ft-bt-ic{flex:0 0 auto;width:30px;height:30px;border:1.5px solid var(--gold-text);border-radius:50%;position:relative;}
+.ft-bt-ic::before{content:'';position:absolute;left:50%;top:7px;width:1.5px;height:11px;background:var(--gold-text);transform:translateX(-50%);}
+.ft-bt-ic::after{content:'';position:absolute;left:50%;top:12px;width:8px;height:8px;border-right:1.5px solid var(--gold-text);border-bottom:1.5px solid var(--gold-text);transform:translate(-50%,0) rotate(45deg);}
+.ft-bt-1 .ft-bt-ic{border-color:var(--gold-light);}
+.ft-bt-1 .ft-bt-ic::before{background:var(--gold-light);}
+.ft-bt-1 .ft-bt-ic::after{border-right-color:var(--gold-light);border-bottom-color:var(--gold-light);}
+.ft-bt-txt{display:flex;flex-direction:column;gap:3px;}
+.ft-bt-txt b{font-size:var(--fs-sm);font-weight:700;color:var(--navy-dark);line-height:1.25;}
+.ft-bt-txt small{font-size:var(--fs-xs);color:var(--muted);letter-spacing:.6px;}
+.ft-bt-1 .ft-bt-txt b{color:#fff;}
+.ft-bt-1 .ft-bt-txt small{color:rgba(255,255,255,.72);}
+.ft-nota{font-size:var(--fs-sm);color:var(--muted);margin-top:18px;font-style:italic;}
+
+/* els quatre passos */
+.ft-passos{padding:64px 0;background:var(--cream);}
+.ft-llista{list-style:none;margin-top:34px;display:grid;gap:26px;}
+.ft-llista li{position:relative;padding-left:62px;}
+.ft-num{position:absolute;left:0;top:-4px;font-family:var(--font-serif);font-size:2.3rem;line-height:1;color:var(--gold-text);font-weight:600;}
+.ft-llista h3{font-family:var(--font-serif);font-size:1.3rem;color:var(--navy-dark);font-weight:600;margin-bottom:6px;}
+.ft-llista p{font-size:var(--fs-sm);font-weight:300;line-height:1.72;color:var(--text);}
+
+/* dues coses */
+.ft-tips{padding:62px 0;background:var(--navy-dark);}
+.ft-tips-graella{display:grid;grid-template-columns:repeat(auto-fit,minmax(272px,1fr));gap:34px;margin-top:28px;}
+.ft-tip h3{font-family:var(--font-serif);font-size:1.25rem;color:var(--gold-light);font-weight:600;margin-bottom:8px;}
+.ft-tip p{font-size:var(--fs-sm);font-weight:300;line-height:1.72;color:rgba(255,255,255,.82);}
+
+/* final */
+.ft-final{padding:64px 0 76px;background:var(--white);}
+.ft-enllacos{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px 30px;}
+.ft-enllacos a{font-size:var(--fs-sm);font-weight:700;color:var(--navy);text-decoration:none;border-bottom:1px solid rgba(27,58,107,.3);padding-bottom:2px;transition:border-color .25s var(--ease-out);}
+.ft-enllacos a:hover,.ft-enllacos a:focus-visible{border-bottom-color:var(--gold);}
+
+@media (max-width:680px){
+  .ft-hero{min-height:66vh;padding-top:96px;}
+  .ft-hero-bg{background-image:url('../assets/img/pages/tast-hero-mobile.webp');background-position:center 40%;}
+  .ft-hero-inner{padding-bottom:52px;}
+  .ft-baixa{padding:52px 0 46px;}
+  .ft-passos,.ft-tips{padding:48px 0;}
+  .ft-final{padding:48px 0 58px;}
+  .ft-llista li{padding-left:50px;}
+  .ft-num{font-size:1.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  .ft-hero-bg,.ft-hero-line{animation:none;}
+  .ft-bt{transition:none;}
+  .ft-bt:hover{transform:none;}
+}

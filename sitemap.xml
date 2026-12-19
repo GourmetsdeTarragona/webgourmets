@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/pages/blog.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -53,6 +53,18 @@
     <lastmod>2026-05-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.gourmetsdetarragona.com/pages/fitxa-de-tast.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.gourmetsdetarragona.com/entrades/plats-oblidats.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/entrades/terrat-estrella-michelin.html</loc>
@@ -452,9 +464,15 @@
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/videos/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.gourmetsdetarragona.com/videos/plats-oblidats.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/videos/reis-medievals.html</loc>

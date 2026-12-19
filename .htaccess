@@ -85,9 +85,6 @@ ErrorDocument 404 /404.html
 # Existeixen al servidor però tornen 404 fins a la seva hora.
 <IfModule mod_rewrite.c>
 # BLOG:AUTO:PROGRAMATS
-  RewriteCond %{TIME} <20261213170000
-  RewriteRule ^entrades/plats-oblidats\.html$ - [R=404,L]
-  RewriteCond %{TIME} <20261213170000
-  RewriteRule ^videos/plats-oblidats\.html$ - [R=404,L]
+  # (cap article programat ara mateix)
 # /BLOG:AUTO:PROGRAMATS
 </IfModule>

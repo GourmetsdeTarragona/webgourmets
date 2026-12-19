@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es" id="html-root">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/img/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/img/favicon-180.png">
+<link rel="shortcut icon" href="../favicon.ico">
+
+<title>Ficha de cata de vino gratis en PDF · Gourmets de Tarragona</title>
+<meta name="description" content="Descarga gratis nuestra ficha de cata de vino en PDF: una hoja, cuatro pasos y el vocabulario justo. Sin registro. En castellano y catalan.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.gourmetsdetarragona.com/pages/fitxa-de-tast.html">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.gourmetsdetarragona.com/pages/fitxa-de-tast.html">
+<meta property="og:title" content="Ficha de cata de vino gratis en PDF">
+<meta property="og:description" content="Una hoja, cuatro pasos y el vocabulario justo para entender un vino. Gratis y sin registro.">
+<meta property="og:image" content="https://www.gourmetsdetarragona.com/assets/img/pages/tast-hero.webp">
+<meta property="og:site_name" content="Gourmets de Tarragona">
+
+<link rel="preload" href="../assets/fonts/playfair-display-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/lato-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/fonts.css?v=20261010">
+<link rel="preload" as="image" href="../assets/img/pages/tast-hero.webp" type="image/webp" media="(min-width: 681px)" fetchpriority="high">
+<link rel="preload" as="image" href="../assets/img/pages/tast-hero-mobile.webp" type="image/webp" media="(max-width: 680px)" fetchpriority="high">
+<link rel="stylesheet" href="../assets/css/icons.css?v=20261010">
+<link rel="stylesheet" href="../assets/css/variables.css?v=20261024e">
+<link rel="stylesheet" href="../assets/css/nav.css?v=20261019">
+<link rel="stylesheet" href="../assets/css/seccions.css?v=20261019">
+<style>
+/* ── Pàgina de la fitxa de tast ── */
+@keyframes ftSettle{from{transform:scale(1.08);}to{transform:scale(1);}}
+@keyframes ftReveal{from{clip-path:inset(0 0 100% 0);}to{clip-path:inset(0 0 0% 0);}}
+
+.ft-hero{position:relative;min-height:72vh;display:flex;align-items:flex-end;overflow:hidden;padding:120px 0 0;background:var(--navy-ink);}
+.ft-hero-bg{position:absolute;inset:0;background-image:url('../assets/img/pages/tast-hero.webp');background-size:cover;background-position:center 45%;opacity:.55;animation:ftSettle 2.8s var(--ease-out) both;}
+.ft-hero-grad{position:absolute;inset:0;background:linear-gradient(to right,rgba(11,22,38,.86) 0%,rgba(11,22,38,.5) 58%,rgba(11,22,38,.18) 88%),linear-gradient(to top,rgba(11,22,38,.92) 0%,rgba(11,22,38,.32) 55%,rgba(11,22,38,.22) 100%);}
+.ft-hero-line{position:absolute;left:4%;top:22%;bottom:15%;width:1px;background:linear-gradient(to bottom,transparent,rgba(184,146,74,.4),transparent);animation:ftReveal 1.2s var(--ease-out) .4s both;}
+.ft-hero-inner{position:relative;z-index:2;max-width:860px;margin:0 auto;padding:0 5% 72px;width:100%;}
+.ft-badge{display:inline-block;font-size:var(--fs-xs);letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--gold-light);border:1px solid rgba(184,146,74,.5);padding:7px 16px;margin-bottom:22px;}
+.ft-tit{font-family:var(--font-serif);font-size:clamp(2.7rem,7vw,4.6rem);line-height:1.04;color:#fff;font-weight:600;}
+.ft-sub{font-family:var(--font-serif);font-style:italic;font-size:clamp(1.15rem,2.6vw,1.7rem);color:var(--gold-light);margin-top:10px;line-height:1.25;}
+.ft-entra{font-size:var(--fs-md);font-weight:300;color:rgba(255,255,255,.84);line-height:1.7;margin-top:22px;max-width:620px;}
+
+.ft-wrap{max-width:900px;margin:0 auto;padding:0 5%;}
+.ft-wrap-estret{max-width:720px;}
+.ft-lab{font-size:var(--fs-xs);letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:var(--gold-text);margin-bottom:12px;}
+.ft-h2{font-family:var(--font-serif);font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.14;color:var(--navy-dark);font-weight:600;}
+.ft-h2-clar{color:#fff;}
+.ft-p{font-size:var(--fs-md);font-weight:300;line-height:1.75;color:var(--text);margin-top:16px;}
+
+/* descàrrega */
+.ft-baixa{padding:72px 0 64px;background:var(--white);}
+.ft-botons{display:grid;grid-template-columns:repeat(auto-fit,minmax(252px,1fr));gap:16px;margin-top:30px;}
+.ft-bt{display:flex;align-items:center;gap:14px;padding:18px 20px;border:1px solid var(--border);background:var(--cream);text-decoration:none;transition:background .25s var(--ease-out),border-color .25s var(--ease-out),transform .25s var(--ease-out);}
+.ft-bt:hover,.ft-bt:focus-visible{background:#fff;border-color:var(--gold);transform:translateY(-2px);}
+.ft-bt-1{background:var(--navy-dark);border-color:var(--navy-dark);}
+.ft-bt-1:hover,.ft-bt-1:focus-visible{background:var(--navy-ink);border-color:var(--gold);}
+.ft-bt-ic{flex:0 0 auto;width:30px;height:30px;border:1.5px solid var(--gold-text);border-radius:50%;position:relative;}
+.ft-bt-ic::before{content:'';position:absolute;left:50%;top:7px;width:1.5px;height:11px;background:var(--gold-text);transform:translateX(-50%);}
+.ft-bt-ic::after{content:'';position:absolute;left:50%;top:12px;width:8px;height:8px;border-right:1.5px solid var(--gold-text);border-bottom:1.5px solid var(--gold-text);transform:translate(-50%,0) rotate(45deg);}
+.ft-bt-1 .ft-bt-ic{border-color:var(--gold-light);}
+.ft-bt-1 .ft-bt-ic::before{background:var(--gold-light);}
+.ft-bt-1 .ft-bt-ic::after{border-right-color:var(--gold-light);border-bottom-color:var(--gold-light);}
+.ft-bt-txt{display:flex;flex-direction:column;gap:3px;}
+.ft-bt-txt b{font-size:var(--fs-sm);font-weight:700;color:var(--navy-dark);line-height:1.25;}
+.ft-bt-txt small{font-size:var(--fs-xs);color:var(--muted);letter-spacing:.6px;}
+.ft-bt-1 .ft-bt-txt b{color:#fff;}
+.ft-bt-1 .ft-bt-txt small{color:rgba(255,255,255,.72);}
+.ft-nota{font-size:var(--fs-sm);color:var(--muted);margin-top:18px;font-style:italic;}
+
+/* els quatre passos */
+.ft-passos{padding:64px 0;background:var(--cream);}
+.ft-llista{list-style:none;margin-top:34px;display:grid;gap:26px;}
+.ft-llista li{position:relative;padding-left:62px;}
+.ft-num{position:absolute;left:0;top:-4px;font-family:var(--font-serif);font-size:2.3rem;line-height:1;color:var(--gold-text);font-weight:600;}
+.ft-llista h3{font-family:var(--font-serif);font-size:1.3rem;color:var(--navy-dark);font-weight:600;margin-bottom:6px;}
+.ft-llista p{font-size:var(--fs-sm);font-weight:300;line-height:1.72;color:var(--text);}
+
+/* dues coses */
+.ft-tips{padding:62px 0;background:var(--navy-dark);}
+.ft-tips-graella{display:grid;grid-template-columns:repeat(auto-fit,minmax(272px,1fr));gap:34px;margin-top:28px;}
+.ft-tip h3{font-family:var(--font-serif);font-size:1.25rem;color:var(--gold-light);font-weight:600;margin-bottom:8px;}
+.ft-tip p{font-size:var(--fs-sm);font-weight:300;line-height:1.72;color:rgba(255,255,255,.82);}
+
+/* final */
+.ft-final{padding:64px 0 76px;background:var(--white);}
+.ft-enllacos{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px 30px;}
+.ft-enllacos a{font-size:var(--fs-sm);font-weight:700;color:var(--navy);text-decoration:none;border-bottom:1px solid rgba(27,58,107,.3);padding-bottom:2px;transition:border-color .25s var(--ease-out);}
+.ft-enllacos a:hover,.ft-enllacos a:focus-visible{border-bottom-color:var(--gold);}
+
+@media (max-width:680px){
+  .ft-hero{min-height:66vh;padding-top:96px;}
+  .ft-hero-bg{background-image:url('../assets/img/pages/tast-hero-mobile.webp');background-position:center 40%;}
+  .ft-hero-inner{padding-bottom:52px;}
+  .ft-baixa{padding:52px 0 46px;}
+  .ft-passos,.ft-tips{padding:48px 0;}
+  .ft-final{padding:48px 0 58px;}
+  .ft-llista li{padding-left:50px;}
+  .ft-num{font-size:1.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  .ft-hero-bg,.ft-hero-line{animation:none;}
+  .ft-bt{transition:none;}
+  .ft-bt:hover{transform:none;}
+}
+</style>
+
+<script>
+const t = {
+  es:{
+    nav_inicio:'Inicio',nav_asoc:'La Asociación',nav_rest:'Restaurantes',
+    nav_premios:'Premios',nav_eventos:'Eventos',nav_blog:'Blog Gourmet',nav_contacto:'Contacto',
+    nav_quienes:'Quiénes somos',nav_como:'Cómo funcionamos',nav_sistema:'El sistema de valoración',
+    nav_visites:'Visitas 2025–26',nav_historic:'Histórico de visitas',
+    nav_gastronia:'Trofeo Gastronia',nav_bacus:'Premio Bacus',nav_palmares:'Palmarés histórico',
+    nav_cenes:'Cenas especiales',nav_cates:'Catas & Visitas',nav_calendari:'Calendario',
+    nav_rest_short:'Restaurantes',nav_premios_short:'Premios',
+    footer_desc:'Asociación gastronómica sin ánimo de lucro.<br>Camp de Tarragona.',
+    footer_nav:'Navegación',footer_legal:'Legal',footer_contacte:'Contacto',
+    footer_avis:'Aviso Legal',footer_privacitat:'Política de Privacidad',footer_cookies:'Política de Cookies',
+    footer_copy:'© 2026 Gourmets de Tarragona · Todos los derechos reservados',
+  },
+  ca:{
+    nav_inicio:'Inici',nav_asoc:'L\'Associació',nav_rest:'Restaurants',
+    nav_premios:'Premis',nav_eventos:'Esdeveniments',nav_blog:'Blog Gourmet',nav_contacto:'Contacte',
+    nav_quienes:'Qui som',nav_como:'Com funcionem',nav_sistema:'El sistema de valoració',
+    nav_visites:'Visites 2025–26',nav_historic:'Històric de visites',
+    nav_gastronia:'Trofeu Gastronia',nav_bacus:'Premi Bacus',nav_palmares:'Palmarès històric',
+    nav_cenes:'Sopars especials',nav_cates:'Tasts & Visites',nav_calendari:'Calendari',
+    nav_rest_short:'Restaurants',nav_premios_short:'Premis',
+    footer_desc:'Associació gastronòmica sense ànim de lucre.<br>Camp de Tarragona.',
+    footer_nav:'Navegació',footer_legal:'Legal',footer_contacte:'Contacte',
+    footer_avis:'Avís Legal',footer_privacitat:'Política de Privacitat',footer_cookies:'Política de Cookies',
+    footer_copy:'© 2026 Gourmets de Tarragona · Tots els drets reservats',
+  }
+};
+function getLang(){return localStorage.getItem('gdt-lang')||'es';}
+function setLang(l){
+  localStorage.setItem('gdt-lang',l);
+  try{var _u=new URL(location.href);if(l==='es'){_u.searchParams.delete('lang');}else{_u.searchParams.set('lang',l);}history.replaceState(null,'',_u);}catch(e){}
+  document.querySelectorAll('.t').forEach(el=>{
+    const k=el.dataset[l];
+    if(k!==undefined) el.innerHTML=k;
+  });
+  document.querySelectorAll('[data-ph-'+l+']').forEach(el=>{el.placeholder=el.getAttribute('data-ph-'+l);});
+  document.querySelectorAll('input[name="locale"]').forEach(i=>{i.value=l;});
+  document.querySelectorAll('.lang-btn').forEach(b=>b.classList.toggle('active',b.getAttribute('data-lang')===l));
+  document.getElementById('html-root').lang=l;
+  const loc=document.getElementById('nl-locale'); if(loc) loc.value=l;
+}
+document.addEventListener('DOMContentLoaded',()=>{setLang(getLang());});
+</script>
+<script>
+/* idioma: resol abans de pintar (parametre ?lang=, preferencia guardada o idioma del navegador) */
+(function(){try{
+  var p = new URLSearchParams(location.search).get('lang');
+  var saved = localStorage.getItem('gdt-lang');
+  var l = (p === 'ca' || p === 'es') ? p
+        : (saved || ((navigator.language || 'es').toLowerCase().indexOf('ca') === 0 ? 'ca' : 'es'));
+  localStorage.setItem('gdt-lang', l);
+  document.documentElement.setAttribute('lang', l);
+  if (l !== 'es') {
+    var st = document.createElement('style');
+    st.id = 'gdt-lang-hold';
+    st.textContent = 'body{visibility:hidden}';
+    document.head.appendChild(st);
+    var drop = function(){ var s = document.getElementById('gdt-lang-hold'); if (s) s.remove(); };
+    document.addEventListener('DOMContentLoaded', drop);
+    setTimeout(drop, 1200);
+  }
+}catch(e){}})();
+</script>
+</head>
+<body>
+<a class="skip-link t" href="#main" data-es="Saltar al contenido" data-ca="Salta al contingut">Saltar al contenido</a>
+
+<!-- NAV (idèntica a la resta del web) -->
+<nav id="nav" aria-label="Menú principal">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <img src="../assets/img/logo-160.webp"
+           alt="Gourmets de Tarragona"
+          >
+    </a>
+    <div class="nav-menu">
+      <div class="nav-item">
+        <a href="../index.html" class="t" data-es="Inicio" data-ca="Inici">Inicio</a>
+      </div>
+      <div class="nav-item">
+        <a href="associacio.html" class="t" aria-haspopup="true" data-es="La Asociación" data-ca="L'Associació">La Asociación</a>
+        <div class="dropdown">
+          <a href="associacio.html" class="t" data-es="Quiénes somos" data-ca="Qui som">Quiénes somos</a>
+          <a href="associacio.html#funcionament" class="t" data-es="Cómo funcionamos" data-ca="Com funcionem">Cómo funcionamos</a>
+          <a href="associacio.html#valoracio" class="t" data-es="El sistema de valoración" data-ca="El sistema de valoració">El sistema de valoración</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="restaurants.html" class="t" aria-haspopup="true" data-es="Restaurantes" data-ca="Restaurants">Restaurantes</a>
+        <div class="dropdown">
+          <a href="restaurants.html" class="t" data-es="Visitas 2025–26" data-ca="Visites 2025–26">Visitas 2025–26</a>
+          <a href="restaurants.html#historic" class="t" data-es="Histórico de visitas" data-ca="Històric de visites">Histórico de visitas</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="premis.html" class="t" aria-haspopup="true" data-es="Premios" data-ca="Premis">Premios</a>
+        <div class="dropdown">
+          <a href="premis.html" class="t" data-es="Trofeo Gastronia" data-ca="Trofeu Gastronia">Trofeo Gastronia</a>
+          <a href="premis.html#bacus" class="t" data-es="Premio Bacus" data-ca="Premi Bacus">Premio Bacus</a>
+          <a href="premis.html#palmares" class="t" data-es="Palmarés histórico" data-ca="Palmarès històric">Palmarés histórico</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="esdeveniments.html" class="t" aria-haspopup="true" data-es="Eventos" data-ca="Esdeveniments">Eventos</a>
+        <div class="dropdown">
+          <a href="esdeveniments.html" class="t" data-es="Cenas especiales" data-ca="Sopars especials">Cenas especiales</a>
+          <a href="esdeveniments.html#cates" class="t" data-es="Catas &amp; Visitas" data-ca="Tasts &amp; Visites">Catas &amp; Visitas</a>
+          <a href="esdeveniments.html#calendari" class="t" data-es="Calendario" data-ca="Calendari">Calendario</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="blog.html" class="t" aria-haspopup="true" data-es="Blog Gourmet" data-ca="Blog Gourmet">Blog Gourmet</a><div class="dropdown"><a href="blog.html" class="t" data-es="Todos los artículos" data-ca="Tots els articles">Todos los artículos</a><a href="../videos/" class="t" data-es="Vídeos" data-ca="Vídeos">Vídeos</a></div>
+      </div>
+      <div class="nav-item">
+        <a href="contacte.html" class="t" data-es="Contacto" data-ca="Contacte">Contacto</a>
+      </div>
+      <div class="nav-item"><a href="newsletter.html" class="nav-cta t" data-es="Newsletter" data-ca="Newsletter">Newsletter</a></div>
+    </div>
+    <div class="nav-right">
+      <button class="lang-btn active" data-lang="es" onclick="setLang('es')">ES</button>
+      <span class="lang-sep">|</span>
+      <button class="lang-btn" data-lang="ca" onclick="setLang('ca')">CA</button>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-item"><a href="../index.html" class="t" data-es="Inicio" data-ca="Inici">Inicio</a></div>
+    <div class="mobile-item"><a href="associacio.html" class="t" data-es="La Asociación" data-ca="L'Associació">La Asociación</a></div>
+    <div class="mobile-item"><a href="restaurants.html" class="t" data-es="Restaurantes" data-ca="Restaurants">Restaurantes</a></div>
+    <div class="mobile-item"><a href="premis.html" class="t" data-es="Premios" data-ca="Premis">Premios</a></div>
+    <div class="mobile-item"><a href="esdeveniments.html" class="t" data-es="Eventos" data-ca="Esdeveniments">Eventos</a></div>
+    <div class="mobile-item"><a href="blog.html" class="t" data-es="Blog Gourmet" data-ca="Blog Gourmet">Blog Gourmet</a></div>
+    <div class="mobile-item"><a href="../videos/" class="t" data-es="Vídeos" data-ca="Vídeos">Vídeos</a></div>
+    <div class="mobile-item"><a href="contacte.html" class="t" data-es="Contacto" data-ca="Contacte">Contacto</a></div>
+    <div class="mobile-item"><a href="newsletter.html" class="t" data-es="Newsletter" data-ca="Newsletter">Newsletter</a></div>
+    <div class="mobile-lang">
+      <button class="lang-btn active" data-lang="es" onclick="setLang('es')">ES</button>
+      <span class="lang-sep">|</span>
+      <button class="lang-btn" data-lang="ca" onclick="setLang('ca')">CA</button>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+
+<section class="ft-hero">
+  <div class="ft-hero-bg"></div>
+  <div class="ft-hero-grad"></div>
+  <div class="ft-hero-line"></div>
+  <div class="ft-hero-inner">
+    <p class="ft-badge t" data-es="Descarga gratuita" data-ca="Descàrrega gratuïta">Descarga gratuita</p>
+    <h1 class="ft-tit t" data-es="Ficha de cata" data-ca="Fitxa de tast">Ficha de cata</h1>
+    <p class="ft-sub t" data-es="Cuatro pasos para entender un vino, en una hoja" data-ca="Quatre passos per entendre un vi, en un full">Cuatro pasos para entender un vino, en una hoja</p>
+    <p class="ft-entra t" data-es="No hace falta saber nada de vino. Solo mirar, oler, probar y escribir lo que notes. Imprímela, llévala a la mesa y deja de decir «está bueno» cuando en realidad tienes mucho más que decir." data-ca="No cal saber res de vi. Només mirar, olorar, tastar i escriure el que notis. Imprimeix-la, porta-la a taula i deixa de dir «està bo» quan en realitat tens molt més a dir.">No hace falta saber nada de vino. Solo mirar, oler, probar y escribir lo que notes. Imprímela, llévala a la mesa y deja de decir «está bueno» cuando en realidad tienes mucho más que decir.</p>
+  </div>
+</section>
+
+<section class="ft-baixa" aria-labelledby="ft-baixa-tit">
+  <div class="ft-wrap">
+    <p class="ft-lab t" data-es="Descárgala" data-ca="Descarrega-la">Descárgala</p>
+    <h2 id="ft-baixa-tit" class="ft-h2 t" data-es="Una hoja, una cara, lista para imprimir" data-ca="Un full, una cara, a punt per imprimir">Una hoja, una cara, lista para imprimir</h2>
+    <p class="ft-p t" data-es="En PDF, tamaño A4. Pensada para que se lea bien impresa en blanco y negro, que es como la vas a imprimir en casa." data-ca="En PDF, mida A4. Pensada perquè es llegeixi bé impresa en blanc i negre, que és com la imprimiràs a casa.">En PDF, tamaño A4. Pensada para que se lea bien impresa en blanco y negro, que es como la vas a imprimir en casa.</p>
+
+    <div class="ft-botons">
+      <a class="ft-bt ft-bt-1" href="../assets/descarregues/fitxa-de-tast-es.pdf" download>
+        <span class="ft-bt-ic" aria-hidden="true"></span>
+        <span class="ft-bt-txt"><b class="t" data-es="Descargar en castellano" data-ca="Descarregar en castellà">Descargar en castellano</b><small>PDF · A4 · 120 KB</small></span>
+      </a>
+      <a class="ft-bt" href="../assets/descarregues/fitxa-de-tast-ca.pdf" download>
+        <span class="ft-bt-ic" aria-hidden="true"></span>
+        <span class="ft-bt-txt"><b class="t" data-es="Descargar en catalán" data-ca="Descarregar en català">Descargar en catalán</b><small>PDF · A4 · 122 KB</small></span>
+      </a>
+    </div>
+    <p class="ft-nota t" data-es="Es gratis y no pedimos nada a cambio: ni el correo, ni registrarte." data-ca="És gratis i no demanem res a canvi: ni el correu, ni registrar-t'hi.">Es gratis y no pedimos nada a cambio: ni el correo, ni registrarte.</p>
+  </div>
+</section>
+
+<section class="ft-passos" aria-labelledby="ft-passos-tit">
+  <div class="ft-wrap">
+    <p class="ft-lab t" data-es="Qué hay dentro" data-ca="Què hi ha dins">Qué hay dentro</p>
+    <h2 id="ft-passos-tit" class="ft-h2 t" data-es="Los cuatro pasos de toda cata" data-ca="Els quatre passos de tot tast">Los cuatro pasos de toda cata</h2>
+    <p class="ft-p t" data-es="Son los mismos que usa cualquier catador profesional, y los mismos de la ficha clásica de la OIV. Lo único que cambia es el vocabulario." data-ca="Són els mateixos que fa servir qualsevol tastador professional, i els mateixos de la fitxa clàssica de l'OIV. L'únic que canvia és el vocabulari.">Son los mismos que usa cualquier catador profesional, y los mismos de la ficha clásica de la OIV. Lo único que cambia es el vocabulario.</p>
+
+    <ol class="ft-llista">
+      <li>
+        <span class="ft-num">1</span>
+        <h3 class="t" data-es="Vista" data-ca="Vista">Vista</h3>
+        <p class="t" data-es="Inclina la copa sobre algo blanco y mira el color y el brillo. Las «lágrimas» que resbalan por el cristal hablan del alcohol, no de la calidad: ese es el primer mito que se cae." data-ca="Inclina la copa damunt d'alguna cosa blanca i mira el color i la brillantor. Les «llàgrimes» que rellisquen pel vidre parlen de l'alcohol, no de la qualitat: aquest és el primer mite que cau.">Inclina la copa sobre algo blanco y mira el color y el brillo. Las «lágrimas» que resbalan por el cristal hablan del alcohol, no de la calidad: ese es el primer mito que se cae.</p>
+      </li>
+      <li>
+        <span class="ft-num">2</span>
+        <h3 class="t" data-es="Nariz" data-ca="Nas">Nariz</h3>
+        <p class="t" data-es="Huele primero con la copa quieta y después moviéndola. No huele igual, y esa diferencia es media cata. La ficha te da tres familias de aroma para orientarte." data-ca="Olora primer amb la copa quieta i després movent-la. No fa la mateixa olor, i aquesta diferència és mig tast. La fitxa et dóna tres famílies d'aroma per orientar-te.">Huele primero con la copa quieta y después moviéndola. No huele igual, y esa diferencia es media cata. La ficha te da tres familias de aroma para orientarte.</p>
+      </li>
+      <li>
+        <span class="ft-num">3</span>
+        <h3 class="t" data-es="Boca" data-ca="Boca">Boca</h3>
+        <p class="t" data-es="Acidez, taninos, cuerpo, alcohol y persistencia. Suena técnico y no lo es: ¿te hace salivar? ¿te seca las encías? ¿cuántos segundos te dura el sabor? Eso es todo." data-ca="Acidesa, tanins, cos, alcohol i persistència. Sona tècnic i no ho és: et fa salivar? t'asseca les genives? quants segons et dura el gust? Això és tot.">Acidez, taninos, cuerpo, alcohol y persistencia. Suena técnico y no lo es: ¿te hace salivar? ¿te seca las encías? ¿cuántos segundos te dura el sabor? Eso es todo.</p>
+      </li>
+      <li>
+        <span class="ft-num">4</span>
+        <h3 class="t" data-es="Conclusión" data-ca="Conclusió">Conclusión</h3>
+        <p class="t" data-es="La parte que más importa y la que casi nadie escribe: si te ha gustado, si lo volverías a pedir y con qué comida. Un año después, esa línea vale más que todas las demás." data-ca="La part que més importa i la que gairebé ningú escriu: si t'ha agradat, si el tornaries a demanar i amb quin menjar. Un any després, aquesta línia val més que totes les altres.">La parte que más importa y la que casi nadie escribe: si te ha gustado, si lo volverías a pedir y con qué comida. Un año después, esa línea vale más que todas las demás.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="ft-tips" aria-labelledby="ft-tips-tit">
+  <div class="ft-wrap">
+    <h2 id="ft-tips-tit" class="ft-h2 ft-h2-clar t" data-es="Antes de servir, dos cosas" data-ca="Abans de servir, dues coses">Antes de servir, dos cosas</h2>
+    <div class="ft-tips-graella">
+      <div class="ft-tip">
+        <h3 class="t" data-es="La temperatura" data-ca="La temperatura">La temperatura</h3>
+        <p class="t" data-es="Espumoso entre 8 y 10 °C · blanco y rosado entre 10 y 12 °C · tinto entre 15 y 18 °C. El tinto «a temperatura ambiente» es una frase de cuando las casas no tenían calefacción." data-ca="Escumós entre 8 i 10 °C · blanc i rosat entre 10 i 12 °C · negre entre 15 i 18 °C. El negre «a temperatura ambient» és una frase de quan les cases no tenien calefacció.">Espumoso entre 8 y 10 °C · blanco y rosado entre 10 y 12 °C · tinto entre 15 y 18 °C. El tinto «a temperatura ambiente» es una frase de cuando las casas no tenían calefacción.</p>
+      </div>
+      <div class="ft-tip">
+        <h3 class="t" data-es="La copa" data-ca="La copa">La copa</h3>
+        <p class="t" data-es="Cógela por el tallo y llénala solo hasta un tercio. Así el vino no se calienta con la mano y le queda aire para soltar el aroma. Es el gesto que más cambia una cata y no cuesta nada." data-ca="Agafa-la pel peu i omple-la només fins a un terç. Així el vi no s'escalfa amb la mà i li queda aire per deixar anar l'aroma. És el gest que més canvia un tast i no costa res.">Cógela por el tallo y llénala solo hasta un tercio. Así el vino no se calienta con la mano y le queda aire para soltar el aroma. Es el gesto que más cambia una cata y no cuesta nada.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ft-final" aria-labelledby="ft-final-tit">
+  <div class="ft-wrap ft-wrap-estret">
+    <h2 id="ft-final-tit" class="ft-h2 t" data-es="Y ahora, a practicar" data-ca="I ara, a practicar">Y ahora, a practicar</h2>
+    <p class="ft-p t" data-es="La cata no se aprende leyendo: se aprende con la copa delante. Rellena la ficha con tres vinos distintos y verás que al tercero ya no necesitas mirarla." data-ca="El tast no s'aprèn llegint: s'aprèn amb la copa davant. Omple la fitxa amb tres vins diferents i veuràs que al tercer ja no et cal mirar-la.">La cata no se aprende leyendo: se aprende con la copa delante. Rellena la ficha con tres vinos distintos y verás que al tercero ya no necesitas mirarla.</p>
+    <p class="ft-p t" data-es="Si quieres saber de dónde salen los vinos que tienes cerca, te hemos contado las doce denominaciones de la provincia y las bodegas que vale la pena visitar." data-ca="Si vols saber d'on surten els vins que tens a prop, t'hem explicat les dotze denominacions de la província i els cellers que val la pena visitar.">Si quieres saber de dónde salen los vinos que tienes cerca, te hemos contado las doce denominaciones de la provincia y las bodegas que vale la pena visitar.</p>
+    <p class="ft-enllacos">
+      <a class="t" href="../entrades/vino-tarragona.html" data-es="El vino en la provincia de Tarragona →" data-ca="El vi a la província de Tarragona →">El vino en la provincia de Tarragona →</a>
+      <a class="t" href="../entrades/catedrals-del-vi.html" data-es="Las catedrales del vino →" data-ca="Les catedrals del vi →">Las catedrales del vino →</a>
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-main">
+    <div class="footer-brand">
+      <img src="../assets/img/logo-160.webp" alt="Gourmets de Tarragona" onerror="this.style.display='none'">
+      <p class="t" data-es="Asociación gastronómica sin ánimo de lucro.<br>Camp de Tarragona." data-ca="Associació gastronòmica sense ànim de lucre.<br>Camp de Tarragona.">Asociación gastronómica sin ánimo de lucro.<br>Camp de Tarragona.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/gourmetsdetarragona/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://www.facebook.com/gourmetstarragona" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://www.youtube.com/@GourmetsdeTarragona" target="_blank" rel="noopener" aria-label="YouTube">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10.2 9.3l5.1 2.7-5.1 2.7z" fill="currentColor" stroke="none"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h3 class="t" data-es="Navegación" data-ca="Navegació">Navegación</h3>
+      <ul>
+        <li><a href="associacio.html" class="t" data-es="Quiénes somos" data-ca="Qui som">Quiénes somos</a></li>
+        <li><a href="restaurants.html" class="t" data-es="Restaurantes" data-ca="Restaurants">Restaurantes</a></li>
+        <li><a href="premis.html" class="t" data-es="Premios" data-ca="Premis">Premios</a></li>
+        <li><a href="esdeveniments.html" class="t" data-es="Eventos" data-ca="Esdeveniments">Eventos</a></li>
+        <li><a href="blog.html" class="t" data-es="Blog Gourmet" data-ca="Blog Gourmet">Blog Gourmet</a></li><li><a href="../videos/" class="t" data-es="Vídeos" data-ca="Vídeos">Vídeos</a></li>
+        <li><a href="gastronomia-tarragona.html" class="t" data-es="Gastronomía de Tarragona" data-ca="Gastronomia de Tarragona">Gastronomía de Tarragona</a></li>
+        <li><a href="newsletter.html" class="t" data-es="Newsletter" data-ca="Newsletter">Newsletter</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3 class="t" data-es="Legal" data-ca="Legal">Legal</h3>
+      <ul>
+        <li><a href="avis-legal.html" class="t" data-es="Aviso Legal" data-ca="Avís Legal">Aviso Legal</a></li>
+        <li><a href="privacitat.html" class="t" data-es="Política de Privacidad" data-ca="Política de Privacitat">Política de Privacidad</a></li>
+        <li><a href="cookies.html" class="t" data-es="Política de Cookies" data-ca="Política de Cookies">Política de Cookies</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3 class="t" data-es="Contacto" data-ca="Contacte">Contacto</h3>
+      <p><a href="mailto:gourmetsdetarragona@gourmetsdetarragona.com">gourmetsdetarragona@gourmetsdetarragona.com</a></p>
+      <p>Tarragona, Catalunya</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="t"
+       data-es="© 2026 Gourmets de Tarragona · Asociación Gastronómica · Todos los derechos reservados"
+       data-ca="© 2026 Gourmets de Tarragona · Associació Gastronòmica · Tots els drets reservats">
+      © 2026 Gourmets de Tarragona · Asociación Gastronómica · Todos los derechos reservados
+    </p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js?v=20261017"></script>
+
+</body>
+</html>
