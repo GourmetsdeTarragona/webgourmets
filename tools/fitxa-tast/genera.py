@@ -24,7 +24,7 @@ def main():
 
     plantilla = io.open(os.path.join(AQUI, 'plantilla.html'), encoding='utf-8').read()
     fonts = ruta_url(os.path.join(ARREL, 'assets', 'fonts'))
-    logo  = ruta_url(os.path.join(ARREL, 'assets', 'img', 'logo-transparent.png'))
+    logo  = ruta_url(os.path.join(ARREL, 'assets', 'img', 'logo.png'))
 
     idiomes = [
         ('es', 'Mi ficha de cata · Gourmets de Tarragona',      'fitxa-de-tast-es.pdf'),
@@ -46,6 +46,7 @@ def main():
                         '--print-to-pdf=' + desti, '--virtual-time-budget=6000',
                         ruta_url(tmp_html)],
                        check=True, capture_output=True)
+        os.remove(tmp_html)          # el HTML intermedio no se guarda
         kb = os.path.getsize(desti) / 1024
         print('  %s  ->  %.0f KB' % (nom_pdf, kb))
 
