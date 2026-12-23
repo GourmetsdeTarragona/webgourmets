@@ -473,6 +473,14 @@
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://www.gourmetsdetarragona.com/assets/img/video/plats-oblidats.jpg</video:thumbnail_loc>
+      <video:title>Platos que ya nadie cocina</video:title>
+      <video:description>Del bull de atún de Torredembarra al bou i arròs de Reus, que hace un siglo ya solo cocinaba una familia. El pescado de roca que nadie compraba, el xapadillo del Delta, las paracotes que se comían en el descanso de la jota, las tres arengadas del desayuno de vendimia y los guisos de la matanza. Quince platos, con fuentes.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/JUjlBXVrUnc</video:player_loc>
+      <video:duration>1075</video:duration>
+      <video:publication_date>2026-12-13</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://www.gourmetsdetarragona.com/videos/reis-medievals.html</loc>
